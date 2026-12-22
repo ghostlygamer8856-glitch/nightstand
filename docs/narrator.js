@@ -1,5 +1,5 @@
 // Casting (who says which words, in which voice) and the bridge to the built-in narrator in voice/worker.js.
-const NARRATORS=[['Sable',4],['June',0],['Ada',3],['Mara',2],['Poppy',1],['Theo',5],['Jude',8],['Otis',7],['Hollis',9],['Boone',6]];/* name, voice number; 0-4 women, 5-9 men */
+const NARRATORS=[['June',0],['Theo',5],['Boone',6],['Mara',2],['Otis',7],['Poppy',1],['Hollis',9],['Sable',4],['Jude',8]];/* name, voice number; 0-4 women, 5-9 men; clearest first (voice 3 dropped too many words) */
 const Voice=(()=>{
   let w=null,ready=null,n=0;const wait=new Map(),V={state:'off',progress:0,rtf:.8,steps:6};
   V.setup=on=>ready||(ready=new Promise((ok,no)=>{V.state='loading';try{w=new Worker('voice/worker.js')}catch(e){V.state='bad';ready=null;return no(e)}
@@ -16,10 +16,10 @@ const Cast=(()=>{
   const rx=n=>n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
   /* for stories with no cast list: find who gets speech tags, guess he or she from the words nearby, hand out voices */
   const auto=(text,narr)=>{const c={},re=new RegExp(`(?:["”’]\\s+(?:${SAY})\\s+([A-Z][a-z]+)|["”]\\s+([A-Z][a-z]+)\\s+(?:${SAY}))`,'g');let m;while(m=re.exec(text)){const n=m[1]||m[2];if(!/^(He|She|It|They|I|We|The|Then|And|But|You)$/.test(n))c[n]=(c[n]||0)+1}
-    const f=[1,3,2,0,4].filter(v=>v!==narr),h=[5,8,7,6,9].filter(v=>v!==narr),o={};
+    const f=[0,2,1,4].filter(v=>v!==narr),h=[5,6,7,9,8].filter(v=>v!==narr),o={};
     Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,10).forEach(([n])=>{let s=0,x;const near=new RegExp(`\\b${n}\\b[^\\n]{0,90}`,'g');while(x=near.exec(text))s+=(x[0].match(/\b(she|her)\b/gi)||[]).length-(x[0].match(/\b(he|his|him)\b/gi)||[]).length;const list=s>0?f:h;o[n]=list[0];list.push(list.shift())});return o};
   /* "Ana f, Tom m, Pip child" -> a voice each */
-  const people=(line,narr)=>{const f=[3,2,0,4,1].filter(v=>v!==narr),h=[5,8,7,6,9].filter(v=>v!==narr),o={he:[]};for(const x of(line||'').split(',')){const m=/^\s*(.+?)\s+(f|m|child)\s*$/i.exec(x);if(!m)continue;const k=m[2].toLowerCase();if(k==='child')o[m[1]]=1;else{const l=k==='f'?f:h;o[m[1]]=l[0];l.push(l.shift())}}return Object.keys(o).length>1?o:null};
+  const people=(line,narr)=>{const f=[0,2,1,4].filter(v=>v!==narr),h=[5,6,7,9,8].filter(v=>v!==narr),o={he:[]};for(const x of(line||'').split(',')){const m=/^\s*(.+?)\s+(f|m|child)\s*$/i.exec(x);if(!m)continue;const k=m[2].toLowerCase();if(k==='child')o[m[1]]=1;else{const l=k==='f'?f:h;o[m[1]]=l[0];l.push(l.shift())}}return Object.keys(o).length>1?o:null};
   /* paras: [{units:[text...], who}] -> for each unit, [{x,v,radio}] */
   const chapter=(paras,cast,narr,full)=>{const names=Object.keys(cast||{}).filter(n=>typeof cast[n]==='number').sort((a,b)=>b.length-a.length).map(n=>({n,v:cast[n],a:new RegExp(`\\b(?:${SAY})\\b[^.?!"“”]{0,22}\\b${rx(n)}\\b`),b:new RegExp(`\\b${rx(n)}\\b(?: \\w+ly)?,? (?:${SAY})\\b`),s:new RegExp(`(?:^|[.!?] )(?:The |the )?${rx(n)}\\b`),any:new RegExp(`\\b${rx(n)}\\b`)}));
     const last={he:null,she:null,it:null};let recent=[],gap=9;const sex=p=>(cast.it||[]).includes(p.n)?'it':(cast.he||[]).includes(p.n)?'he':p.v<5?'she':'he';

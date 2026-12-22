@@ -4,7 +4,7 @@
 {
 const $=i=>document.getElementById(i),root=document.documentElement,body=document.body,read=$('read'),flow=$('flow'),feed=$('feed'),au=$('au'),sea=$('sea');
 const WEB=/(^|\.)(github\.io|localhost)$/.test(location.hostname);/* the GitHub website, as opposed to the page inside Claude */
-const REPO='https://github.com/ghostlygamer8856-glitch/nightstand';
+
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const mmss=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
@@ -189,9 +189,9 @@ au.addEventListener('pause',()=>{if(want&&!au.ended&&!au.seeking&&(isLive()?live
 
 /* built-in narrator: makes the sound on this device a little ahead of where you are, and plays it in blocks */
 let parts={};
-const LIVE={heart:3,bella:0,sarah:3,nicole:4,emma:0,michael:5,fenrir:9,puck:8,george:7};/* closest built-in voice to each recording voice */
+const LIVE={heart:0,bella:2,sarah:0,nicole:2,emma:0,michael:5,fenrir:5,puck:5,george:6};/* closest built-in voice to each recording voice */
 const autoCast=b=>b._cast||(b._cast=Cast.auto(C.map(c=>c.b.map(x=>x[2]||'').join('\n')).join('\n'),narrOf(b)));
-const narrOf=b=>P.vo[b.id]??b.narr??LIVE[(b.voice||'').toLowerCase()]??[4,5,0,8][[...b.id].reduce((a,c)=>a+c.charCodeAt(0),0)%4];
+const narrOf=b=>P.vo[b.id]??b.narr??LIVE[(b.voice||'').toLowerCase()]??[0,5,6,2][[...b.id].reduce((a,c)=>a+c.charCodeAt(0),0)%4];
 const pieces=i=>{const c=U[i].c;if(!parts[c]){const ps=[],m=[];let q=null;U.forEach((u,j)=>{if(u.c!==c||u.hd||u.k)return;if(u.q!==q){ps.push({units:[],who:u.w});m.push([]);q=u.q}ps.at(-1).units.push(u.x);m.at(-1).push(j)});
     const o={};Cast.chapter(ps,bk.cast||Cast.people(bk.people,narrOf(bk))||autoCast(bk),narrOf(bk),!!P.cast).forEach((us,a)=>us.forEach((x,b)=>o[m[a][b]]=x));parts[c]=o}
   return U[i].hd?[{x:U[i].x,v:narrOf(bk)}]:parts[c][i]||[]};
