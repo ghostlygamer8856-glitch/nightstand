@@ -1,0 +1,65 @@
+name: Record new stories
+on:
+  push:
+    branches: [main]
+    paths: ['stories/**', 'tools/narrate.py', '.github/workflows/narrate.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: narrate
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    outputs:
+      list: ${{ steps.l.outputs.list }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "list=$(python3 tools/narrate.py --list)" >> "$GITHUB_OUTPUT"
+  record:
+    needs: find
+    if: needs.find.outputs.list != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.find.outputs.list) }}
+    env:
+      NARRATOR_CACHE: ${{ github.workspace }}/.narrator
+      STORY: ${{ matrix.id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: sudo apt-get install -y -q ffmpeg >/dev/null && pip install -q kokoro-onnx==0.6.1 soundfile scipy
+      - run: python tools/narrate.py --only "$STORY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: story-${{ matrix.id }}
+          path: |
+            docs/audio/${{ matrix.id }}/
+            docs/books/${{ matrix.id }}.json
+  shelve:
+    needs: [find, record]
+    if: always() && needs.find.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        if: needs.find.outputs.list != '[]'
+        with: { pattern: 'story-*', merge-multiple: true, path: docs }
+      - run: python3 tools/narrate.py --shelf
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "Nightstand narrator"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet && exit 0
+          git commit -qm "Add new recordings"
+          git pull -q --rebase origin main
+          git push -q
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

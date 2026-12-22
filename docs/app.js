@@ -91,7 +91,7 @@ $('grid').onclick=e=>{const b=e.target.closest('button');if(b)open(b.closest('.c
 const chunks=t=>{const o=[];for(const x of(t.match(/.+?[.?!:…]["”’)]*(?=\s|$)|.+$/g)||[]).map(x=>x.trim()).filter(Boolean)){const l=o.length-1;if(l>=0&&(o[l].length<55||x.length<28)&&o[l].length+x.length<240)o[l]+=' '+x;else o.push(x)}return o};
 const fromText=s=>s.ch.map((c,n)=>{const b=[];let p=0;for(const para of c.x.split(/\n+/).map(x=>x.trim()).filter(Boolean)){if(/^([*#~_\-•]\s*){3,}$/.test(para))b.push(['s',p]);else for(const u of chunks(para.replace(/\*\*?([^*]+)\*\*?/g,'$1')))b.push(['p',p,u]);p++}return{t:c.t||chName(n),m:String(n+1),b}});
 const cache={};
-const loadBook=async b=>{if(b.own)return fromText(b);return cache[b.id]||(cache[b.id]=fetch(b.file).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{delete cache[b.id];throw e}))};
+const loadBook=async b=>{if(b.own)return fromText(b);return cache[b.id]||(cache[b.id]=fetch(b.file).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>d.ch||d).catch(e=>{delete cache[b.id];throw e}))};
 
 /* ---------- reader ---------- */
 let bk=null,C=[],U=[],first=[],S={at:0,ch:0,t:0,u:0},W=1,total=1,page=0,quiet=0;

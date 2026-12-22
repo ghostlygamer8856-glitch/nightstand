@@ -1,0 +1,694 @@
+title: MOLT
+hook: They found the shell first. It was four hundred metres wide.
+blurb: A stranded welder on an ocean moon finds survivors living inside the shell of a dead crab the size of a town. Then she looks for whatever killed it, and there isn’t a wound.
+cover: deep
+voice: Emma
+pace: 0.9
+radio: Bram=George, Candlewick=Isabella, Halloran=Michael
+people: Bram m, Yusra f, Kettle m
+order: 1
+---
+
+# Bright Water | 40 m
+
+The first thing I learned about the ocean on Ondine was that it was beautiful, and I have never forgiven it for that.
+
+My pod came down hard and sank forty metres before the floats caught on something and held. When the lights steadied, I was hanging above a reef the size of a city. Orange fans taller than houses opened and closed like slow hands. Fish with glass bodies drifted past the window, and I could see their hearts going. Sunlight came down in long ropes.
+
+I sat there bleeding from the eyebrow and thought, well, there are worse places.
+
+My name is Imogen Pike. I was a hull welder on the survey ship Marigold. Everyone called me Pike, and everyone thought the fish joke was theirs. There were sixty-one of us aboard. I had watched the Marigold break in half through a window no bigger than a dinner plate, and I had seen eleven other pods leave her. By the time my radio warmed up, not one of them was answering.
+
+I called for nine hours. I used the proper words at first. Then I just read out names.
+
+On the tenth hour, somebody read one back.
+
+[radio: Bram] Pike. Imogen Pike. We have you, Pike. This is station Low Lantern. My name is Bram Sorley. You're not alone out there, love. We've got lights, we've got air, and we've got soup.
+
+I cried so hard that I fogged up the window. I'm not ashamed of it. He had the kind of voice you'd want beside a hospital bed, and he waited until I was finished.
+
+Low Lantern was an old survey station, he said, from an expedition that had come here two years before us and never been collected. There were three of them left. They were four kilometres to my west and a good deal further down. Three hundred and ten metres. My suit was rated for five hundred. The pod had a dive sled clipped under the seat, a little torpedo with handles that pulled you along behind it. I could be there before dark.
+
+"What about the others?" I asked. "There were eleven pods."
+
+The radio hissed for a while.
+
+[radio: Bram] Let's get you in first. Follow the reef west until it stops. You'll know when it stops. And Pike? Keep your lamp off on the way down.
+
+"Why?"
+
+[radio: Bram] Saves the battery.
+
+I want to be fair to Bram. I've had a long time to think about that answer, and it was the only thing he told me that day that I'd call a lie. Everything else he just left out.
+
+I packed the water, the ration bricks and my welding torch, because a welder who leaves her torch behind is just a person with bad knees. Then I flooded the lock and went out into all that gold light.
+
+It took an hour to cross the reef. I'd love to tell you I felt something watching me. I didn't. I felt like a tourist. A ray with a wingspan like an aeroplane passed over, trailing small bright fish, and I laughed out loud inside my helmet.
+
+Then the reef stopped.
+
+It stopped the way a table stops. One moment there was colour underneath me, and the next there was nothing, just blue going to darker blue, going to a colour I don't have a word for. The cold came up out of it like breath. I hung over the edge holding the sled, and my legs kicked by themselves, the way they do when you dream about falling.
+
+I noticed one odd thing. The rim of the reef was worn down. All along the edge, as far as I could see in both directions, there were smooth notches cut in the coral, each about as wide as a road. They were evenly spaced. I counted six, then a gap, then six more.
+
+I thought: glaciers. I actually thought that. On a warm moon with no ice.
+
+I tipped the sled down and squeezed the throttle.
+
+The light went quickly. By a hundred metres the gold was gone. By two hundred the only bright thing in the world was the number on my wrist. I kept my lamp off, like he'd said. I listened to my own breath, in and out, and to the little motor whining, and I watched the numbers climb.
+
+At two hundred and sixty metres, I felt it.
+
+I say felt, because it didn't come through my ears. It came through my ribs. It was a deep, patient sound, like somebody at the door of a very large house.
+
+[knock]
+
+Three knocks. Then quiet. I let go of the throttle and hung there in the black with my heart going like one of those glass fish.
+
+[knock]
+
+Three more.
+
+And then, far below my boots, a light came on. It was small and yellow and square, and it looked exactly like a kitchen window.
+
+I have never been so happy to see anything in my life. I pointed myself at it and went down.
+
+# Low Lantern | 310 m
+
+You'd expect a station at the bottom of the sea to look like a machine. Low Lantern looked like a village that had been swallowed.
+
+It stood on six fat legs inside a cave. That's what I took it for, coming in. There was a great pale roof curving up and over, higher than my eyes could follow, and the station sat under it with its yellow windows lit, like a toy left in a cathedral. Three round cabins, joined by tubes. A dock. A mast. Somebody had painted a sunflower on the airlock.
+
+The door opened, the water dropped away, and a pair of enormous hands took my helmet off.
+
+"There she is," said Bram Sorley. "Look at that. She's got a face and everything."
+
+He was sixty or so, big and stooped, with a grey beard he'd been cutting with kitchen scissors. He held on to my shoulders a second longer than you would with a stranger. His eyes were wet. I remember thinking how glad he was to see me. I still think he was. That's the part I turn over at night.
+
+The other two were waiting in the galley. Dr Yusra Haddad was the biologist, small and exact, with a pencil through her hair and ink on every finger. She shook my hand and looked at my cut eyebrow as if she'd be marking it later. Kettle was the mechanic. If he had a first name I never got it out of him. He was about my age, long and thin and cheerful, and he had already ladled my soup.
+
+"It's kelp," he said. "It's all kelp. But I do a lot with it."
+
+It was the best thing I have ever eaten.
+
+They let me finish the bowl before anyone said anything serious. Then Bram told me about the pods. They had heard four on the radio. Two went silent on the way down. One had been too deep before the floats opened. And one had just stopped talking in the middle of a word.
+
+"There was nothing to be done," Bram said. Yusra looked at the table.
+
+"What lives out there?" I asked.
+
+Nobody answered. It's a strange thing to watch three people decide, without looking at each other, who's going to speak.
+
+"Come and see the roof," said Yusra.
+
+She took me up a ladder into a little glass blister on top of the station, where they kept the big lamp. She switched it on, kept it low, and swung the beam up.
+
+I'd been wrong about the cave. The roof was the colour of old teeth, and it was covered in bumps, each one the size of a car, laid out in curving rows. Between them ran grooves, as neat as stitching. The beam slid along until the far edge faded into the murk, and the roof still hadn't ended. It curved down on every side of us like an upturned bowl.
+
+"You're a welder," Yusra said. "What's it made of?"
+
+I looked for a while. "It's not rock. It's laid down in layers. It's plate." I felt stupid saying it. "It looks like something built it."
+
+"Something grew it." She was watching my face. "It's a carapace. It's the top shell of an animal. We're parked underneath one."
+
+I laughed, because it was obviously a joke. She let me laugh until I ran out.
+
+"It's four hundred metres across," she said. "We measured it the first week. We were so excited. You have to understand, we'd come forty light years to look for anything bigger than a shrimp." She moved the beam to a spot high on the front of the shell. There were two smooth round openings there, side by side, and either one could have swallowed the Marigold's bridge. "Those are for the eyes."
+
+I looked at those two dark holes and they looked at me.
+
+"A crab," I said.
+
+"It isn't a crab. It just happens to be shaped like one. Things do end up shaped like crabs. It's a good shape. On Earth, nature came up with it at least five separate times." She clicked the lamp off. "If you want to be heavy and safe and eat whatever you like, you end up as a crab."
+
+We sat in the dark. The station creaked around us.
+
+"So it's dead," I said.
+
+"The shell's empty. We moved in because it's shelter. Nothing bothers us under here."
+
+"What killed it?"
+
+I heard her put the pencil back in her hair.
+
+"We've been arguing about that," she said, "for two years."
+
+[knock]
+
+It came up through the ladder and the glass and the bones of my backside. Three knocks. Below us, without any fuss, every light in Low Lantern went out. I heard Kettle stop in the middle of a whistle.
+
+"House rule," Yusra whispered. Her hand had found my sleeve. "When it knocks, we go dark. And we don't talk until it's done."
+
+"Until what's done?"
+
+She didn't answer. I listened to three people breathing very carefully. Something in the water outside went by for a long time.
+
+# The Board | 313 m
+
+There was a chalkboard by the airlock. Every morning Bram wrote the day's depth on it, and under that he wrote something encouraging.
+
+My first morning it said 310, and under that, Welcome Pike.
+
+My second morning it said 311. Soup again!
+
+My third morning it said 313, and he hadn't written anything underneath.
+
+"That's going up," I said to Kettle. We were in the workshop, and he was showing me the hull repairs they'd been putting off. "Or down. The number's getting bigger."
+
+"Tide," said Kettle.
+
+"Three metres of tide? In three days? All in one direction?"
+
+He scratched his ear with a spanner. "I asked Bram once. He says the gauge drifts." He gave me a cheerful look with a crack in it. "I've found that if I don't ask Bram things, I sleep all right."
+
+So I went to work. It's what I do when I'm frightened. There was a stress crack on the number four leg, and I took my torch outside and lay on my back in the silt and ran a bead along it. It was lovely metal, old and honest. After an hour I'd nearly forgotten where I was.
+
+When I'd finished, I had half a tank left, and I looked up at that great pale roof, and I got curious.
+
+I've inspected a lot of hulls. You learn that things break the way they were used. A ship that hit something has a dent with a story in it. A ship that was cut apart has edges. If something had killed the animal that wore this shell, then somewhere there would be a wound. A bite, or a crack, or a hole. I wanted to find it. I think I wanted to shake its hand, whatever it was.
+
+I took the sled up and went over the shell row by row, with my lamp turned down to a glow.
+
+It took me two hours, and there was no wound. There were scrapes and barnacles, and old healed scars that must have been a hundred years deep. Inside there wasn't so much as a scrap of meat or a bone. I found the sockets where the legs had been, ten of them, each one a tunnel you could drive a train through. They were perfectly clean. They looked like the fingers of an empty glove.
+
+I followed the curve round to the back, and that was where I found the seam.
+
+It ran all the way along the rear edge, where the top shell met the bottom, side to side, four hundred metres. The two halves had come apart as neatly as a suitcase. Nothing had been smashed. There were no teeth marks and no jagged edges. The gap was tall enough to sail a ship through.
+
+I hung there and looked at it, and I thought about my gran.
+
+She lived by the sea when I was small. She used to take me along the tide line, and one day I found a dead crab, a perfect one, and I cried about it. She picked it up and opened it from the back with her thumb. It was empty. She said, don't be daft, Immy. He's not dead. He's only taken his coat off.
+
+I don't remember the ride back. I remember standing in the galley with water running off me, and the three of them looking up from the table.
+
+"It's a molt," I said.
+
+Kettle said, "It's a what?"
+
+"The shell. It split along the back. There's no damage and there's no body, because it never died." My teeth were chattering. "That's not a skeleton out there. It's an old coat. It got too small."
+
+Nobody spoke. Yusra had taken the pencil out of her hair and was holding it in both hands, very tightly. She wasn't surprised. It was much worse than that. She looked like someone who'd been carrying a heavy thing alone for a long time, and had just seen another person pick up the other end.
+
+"How much do they grow?" asked Kettle. "When they do that. How much bigger do they get?"
+
+"It varies," said Yusra.
+
+"Yusra."
+
+"A third," she said. "Sometimes half again."
+
+Kettle worked it out. I watched his lips move. Four hundred metres, and half again.
+
+Bram got up, very slowly, and began collecting the bowls. "Well," he said. "That was a long time ago. That shell's been here for years. Wherever he's gone, he's gone."
+
+He put the bowls in the sink. He ran the tap. He had his back to us, so I don't think he knew that I could see his reflection in the dark window, and that his eyes were shut.
+
+# Soft | 316 m
+
+That night Yusra told me how they do it.
+
+We were in the lab with the door shut and a single lamp under the bench. She had tanks in there, little ones, with little local crabs in them, each about the size of a coin. Hundreds of them. She'd been watching them take off their coats for two years.
+
+"First they go off their food," she said. "Then they get restless and start to walk. They go down, always down, somewhere deep and private. They drink water until they swell up like a balloon, and the old shell cracks along the back. And then they pull themselves out. All of it. The legs, the feelers, the lining of the stomach. The skin of the eyes." She tapped the glass gently. "It takes hours. It looks like agony. I don't know if it is."
+
+"And then?"
+
+"And then they're soft. That's the interesting part. For a few days they've got no shell at all, only skin. Anything could kill them. So they hide, and they keep very still, and while they're soft they grow. Then the new shell hardens." She nudged a tank toward me with one inky finger. "Do you see what this one is doing?"
+
+I bent down. A tiny pale crab was sitting next to its own empty shell. It was holding one of the old legs in its claws, and its mouth was working. It was eating it.
+
+"They need the minerals," said Yusra. "You can't make a new coat out of nothing. So they always come back for the old one."
+
+I straightened up. Neither of us looked at the ceiling.
+
+"Always?" I said.
+
+"In the tanks, yes."
+
+"How long after?"
+
+"In the tanks, a day or two." She took her glasses off and rubbed her eyes, and left ink on her cheek. "I've tried to work it out for something that size. A bigger animal lives slower. Its heart might beat once a minute. A day for this little one could be years for him. So he might've come back before we ever got here and had all he wanted. Or."
+
+"Or he's on his way."
+
+"I did tell Bram," she said. "I told him the first winter. He asked me not to say it in front of Kettle."
+
+***
+
+I couldn't sleep. My bunk was in the end cabin, under a round window, with nothing outside but black. I lay there listening to the station. After three nights I knew its noises. The pump had a hiccup. The tube to the dock ticked as it cooled.
+
+At some point I noticed a noise I didn't know.
+
+It was a long way off and very regular. A scrape, and then a rest. A scrape, and then a rest. It was dry somehow, even through all that water, like a spoon going round the inside of a bowl.
+
+I put my hand flat against the wall and felt it there. I climbed out of bed in my socks and went along the tube, touching the wall every few steps, following it like a warm pipe. It got stronger toward the galley. The lights were off. Bram was sitting at the table in the dark with both hands around a mug.
+
+He didn't jump. He just moved his foot and pushed out a chair for me.
+
+We sat and listened to it together. Scrape. Rest. It was above us, and off to the north side, somewhere out at the edge of the roof.
+
+"How long's it been doing that?" I whispered.
+
+"This time? About an hour."
+
+"This time."
+
+He turned the mug around by its handle. "I've got a brother," he said. "Anders. He's at the other station, Candlewick. It's down the slope a way. We used to talk every night, the two of us, on the radio. He'd do the football scores, only he'd make them up." He smiled into the mug. "They stopped answering a while back. You can still see their lights, though, if it's clear. They've still got their lights on. So that's something."
+
+Scrape. Rest.
+
+"Bram," I said. "Is that thing eating the roof?"
+
+He was quiet for so long that I thought he hadn't heard me.
+
+"It never takes much," he said.
+
+I looked up through the galley window. The big lamp was off, but there was a faint glow from the instruments, and it reached a little way into the water. Pale crumbs were coming down. They drifted past the glass, slow and soft, turning over and over. They settled on the sill in a neat white line.
+
+It looked like snow.
+
+# The Other Light | 324 m
+
+The board said 324 in the morning. Under it, in careful capitals, Bram had written, Clear today.
+
+He was right. The water had gone as still as glass, and from the lamp room you could see further than I'd have believed. The seabed ran away from us in a long grey slope. Right down at the bottom of it, tiny and yellow, there was a cluster of lights.
+
+"Candlewick," said Kettle. He was squeezed in beside me with a pair of field glasses. "Six people. They had a table tennis table. We were very bitter about it."
+
+"How deep is that?"
+
+"Five forty, near enough. We can't walk it. Suits won't take it. The crawler sub would." He handed me the glasses. "Bram won't let me. I've asked and asked. He says if they wanted visitors, they'd ring."
+
+I found the lights and tried to hold them steady. They were square windows, warm ones, two rows of them. Around them stood a lot of tall dark shapes that I couldn't make out. Masts, maybe, or rocks.
+
+"Have you ever tried just listening?" I said. "Not calling. Listening."
+
+We got out the good receiver. Kettle turned the dial as if he was cracking a safe. There was hiss, and more hiss, and then a woman's voice, so clear that we both grabbed the bench.
+
+[radio: Candlewick] This is Candlewick. We're all right. We have power and we have air. If you can hear this, come to the lights. This is Candlewick.
+
+Kettle made a sound like he'd been hit. "That's Marguerite," he said. "That's Marguerite, she did the plants, she's alive." He was already reaching for the transmit key.
+
+I caught his wrist. "Wait. Listen."
+
+[radio: Candlewick] This is Candlewick. We're all right. We have power and we have air. If you can hear this, come to the lights. This is Candlewick.
+
+"There's a click," I said. "At the end, before it starts again. It's a recording. It's going round."
+
+"So she set it going. So what? That's sensible. That's what I'd do." His eyes were bright. "Pike, they've got power. Someone's got to be topping up the cells. A station doesn't run itself for five months. If nobody's home, then who's keeping the lights on?"
+
+It was a good question. I've since learned the answer. At the time I just thought about eleven pods, and how I'd read out names for nine hours in the dark until somebody read one back.
+
+"Let's go and ring the doorbell," I said.
+
+***
+
+Bram lost his temper. It was an awful thing to see, because he clearly wasn't used to it, and it came out all in the wrong order. He said the sub wasn't fit. I said I'd fix it. He said we'd waste the cells. Kettle said we'd bring back more. He said he was in charge. Yusra looked up from her notebook and asked him, quite kindly, what he was afraid we'd find.
+
+That finished it. He sat down as if someone had cut his strings.
+
+"If you go," he said, "you go dark. You hear me? No lamps. No pinging. You don't call us, whatever happens, not until you're back under the roof. And if it knocks, you stop. You stop everything, and you be a stone."
+
+"All right," I said.
+
+"Say it."
+
+"We'll be a stone."
+
+He got up and went to the locker and came back with a tin box, dented at one corner. He put it in Kettle's hands. "Biscuits," he said. "Real ones. I've been saving them. Give them to my brother." He tried to say something else, and couldn't, and went off to his cabin.
+
+It took me five hours to make the crawler safe. It was a fat little thing with two seats and a bubble window, and tracks like a tractor. Kettle had named her Doris. I patched her seals and greased her hatch and checked every weld twice. When I came out from under her, Yusra was standing there with her notebook hugged to her chest.
+
+"I want you to look at something for me," she said. "On the way out. The feet of the station. I can't see them properly from inside, and Bram gets upset when I suit up."
+
+"What am I looking for?"
+
+"I'd rather not say. I'd like you to just look, and tell me what a welder sees."
+
+So as Kettle eased Doris out of the dock, with the lamps off and the motor purring, I pressed my face to the bubble and looked at Low Lantern's six fat feet.
+
+When you build a station, you bolt it down. There were the bolts, good big ones. But something had been added over them. Round each foot, a thick grey collar had been smeared on, lumpy and glossy, like glue squeezed from a tube. It went halfway up the legs. There were grooves in it. They were rounded, and side by side, and very wide, the way your fingers leave marks in clay.
+
+"Kettle," I said. "Who poured the cement?"
+
+He glanced over. "What cement?" he said.
+
+# Candlewick | 540 m
+
+It took three hours to reach the lights.
+
+We didn't talk much. Doris ground along through the silt, and the slope went down and down. The roof of our own shell sank away behind us until it was only a pale smudge, like a moon behind cloud. Kettle hummed. He had the biscuit tin on his knees.
+
+After the second hour, things began to loom up on either side.
+
+The first was a cargo sled, one of the old expedition's, standing on its end. The second was a weather buoy. Then came the ribs of a landing craft, planted upright in a row. They were all grown over with soft weed, and they'd been set quite close together, like headstones.
+
+"It's a wreck field," said Kettle. "Currents, probably. They sweep everything down to the same place."
+
+"Currents don't stand things up," I said.
+
+Then we came round a big dark slab, and I saw letters on it. White paint, a metre high. I'd touched up that paint myself, hanging off the side in orbit with a brush taped to my glove, and I'd done the G badly, and I'd always meant to fix it.
+
+MARIGOLD.
+
+It was the whole nose of her. She had come apart in the sky six days before. There was no weed on her at all. She was standing straight up on the torn end, and round the bottom, holding her in place, was a thick grey collar. It was still shiny.
+
+Kettle had stopped humming.
+
+"Somebody put that there," I said.
+
+"Let's just get the others," said Kettle. "Let's get them and go home."
+
+Candlewick was ahead of us, all its windows glowing. It was a pretty thing. It had curtains. We bumped up against the dock and the clamps took us, and the lock cycled, as smooth as you like, and the door opened on a warm bright room with a table tennis table in the middle of it.
+
+"Hello?" called Kettle. "It's room service!"
+
+There were four plates on the counter. Whatever had been on them had dried to a skin. There was a jigsaw, nearly finished. A fern in a pot had grown right across the floor toward the lamp and died there. The air was dry and stale, and it tasted of pennies. From the radio room, down a short passage, we could hear Marguerite.
+
+[radio: Candlewick] This is Candlewick. We're all right. We have power and we have air. If you can hear this, come to the lights.
+
+There was nobody in the bunks, and nobody in the store. Six suits hung in the locker, so they hadn't gone outside. But the hatch to the lower cabin was shut, and someone had welded it shut, from our side, in a hurry, by a person who had never welded before.
+
+Kettle went to find the power cells. I went to the radio.
+
+The recorder was going round on its little spool. Beside it was the station log, open, with a pencil in the fold. The last page was in big, sprawling handwriting. I know it by heart. I've tried not to.
+
+It said: Bram, don't come. Don't send anybody. We thought the lights would keep it off. It likes the lights. It's the only thing it does like. When Marguerite's message was playing it was so gentle with us, and when we turned it off it started feeling about for what was wrong. So we've left everything on. We think if we leave it all on and stay out of its way it won't pick at us. It's moved us again tonight. Tell them it doesn't hate us. I don't think it knows we're in here. Anders.
+
+I read it twice. Then I heard Kettle calling from the far end, in a puzzled voice.
+
+"Pike? These cells are flat. They've been flat for months. There's a cable come up through the floor, and I think it's feeding the lights, but it isn't one of ours. It's sort of." He stopped. "It's sort of warm."
+
+Out in the main room, very quietly, a ball rolled off the table tennis table.
+
+It bounced on the floor. Then it began to roll, and it kept on rolling, across the room, faster and faster, until it clicked against the wall. All the plates slid down the counter, one after another. The jigsaw poured onto the floor.
+
+The room was tilting.
+
+I got to the window and held on to the frame. Outside, the wreck field was tilting too. The landing craft and the buoy and the nose of the Marigold all leaned over together, as if they were painted on a single sheet. Silt was pouring off the edges in long grey curtains. Beyond the furthest wreck, where the ground should have gone on, it stopped. There was an edge. Something came up over it, jointed, thick as a tower block, and went up past the window, and up, and up. Then it bent in the middle and came down, a long way off.
+
+I counted. I couldn't help it. Five on the left side. Five on the right.
+
+We hadn't driven across a wreck field.
+
+We'd driven up onto its back. All of it, the ships and the station and the lights, was something it was wearing.
+
+# Be a Stone | 566 m
+
+"Doris," said Kettle. "Now. Doris, now."
+
+We ran downhill across the room, and then it swung, and we were running up. We fell through the lock and into the seats. I hit the clamps. Kettle had the motor going before the hatch was shut.
+
+"Lamps off," I said.
+
+"They are off."
+
+"Go slowly."
+
+"Pike, I swear to God."
+
+"Slowly, Kettle. We're a rock. We're a bit of rock that's sliding off."
+
+He'd gone the colour of candle wax, but he did it. He let the brakes out an inch at a time, and Doris began to creep backward down the slope between the wrecks, the way a pebble goes down a roof. The ground under us was rising and falling, slowly and hugely. It was walking. I could feel each foot go down. The step came first, and then a long time afterward came the sound.
+
+I looked back once. Past Candlewick's pretty windows, at the front of the great back, two stalks stood up out of the dark, thick as lighthouses. There was something round at the top of each one, black and wet. They were turning, a little at a time, and never both together.
+
+We were forty metres from the edge when the biscuit tin slid off the seat.
+
+I saw it go. I saw Kettle see it. He got a hand to it, and it turned over on his fingertips, and it hit the steel floor of the crawler on its dented corner. It rang like a bell.
+
+The walking stopped.
+
+I've been in some quiet places. I have never been anywhere as quiet as that. The silt hung in the water. Doris ticked. Kettle was looking straight at me with his hand still stretched out, and I put my finger to my lips, and he nodded.
+
+[knock]
+
+It was right underneath us. I felt it in my teeth. And I understood, then, what the knocking was for. It wasn't a signal. It wasn't talking to anyone. Have you ever tapped along a wall to find out where it's hollow?
+
+[knock]
+
+We were hollow. We were a little hollow thing full of air, sitting on its back where there hadn't been one before. It had noticed.
+
+The claw came over from the left. I won't tell you how big it was, because I only ever saw parts of it, and none of the parts had an end. It was mossy. There were whole gardens on it, and small white fish were living in the hinge. It came down beside us as gently as somebody reaching for a ladybird. Then the tip of it, the very finest tip, which was about the size of a bus, touched our front bumper, and turned us round to see what we were.
+
+"It's going to put us with the others," Kettle whispered. His lips hardly moved. "It's going to stick us down."
+
+I could see the grey stuff already, gathering at its mouth.
+
+I had my hand on the torch at my belt. I don't know what I thought I'd do with it. Kettle was looking past me, through the bubble, up toward those round black eyes. He had an expression that I'd seen on him when he was working out a sum.
+
+"It likes lights," he said.
+
+"No," I said.
+
+"There's one suit. It's got a good big lamp on it." He was already wriggling into the thing. He'd have fitted through a letterbox, Kettle. "I'll go off the right side. It'll want to see what I am. You let the brakes right off, and you roll."
+
+"The suit's not rated for this. You'd have ten minutes."
+
+"I'm very quick," said Kettle.
+
+I had hold of his arm. I've got strong hands. I want that written down somewhere, that I had hold of him and I'm strong. He undid my fingers one by one, quite politely.
+
+"Tell Bram his brother said thanks for the biscuits," he said. He went out through the floor.
+
+I saw his lamp come on. It was a small, clear, white light, and he swung it round and round over his head like a boy with a sparkler. He ran. He bounced away over that enormous back with great silly leaping strides, in and out among the wrecks. Over the suit radio, I could hear that he was whistling.
+
+Both the eyes turned. The claw lifted off my bumper.
+
+I let go of the brakes.
+
+I went off the edge backward, and dropped, and hit the slope, and rolled. When Doris stopped rolling, I was hanging upside down in my straps with blood in my eyes again. A very long way above me, I could see his light. It was still going round. The claw had closed in a cage around it, ever so carefully, not touching.
+
+The whistling went on for a while. Then it knocked on him, to see what he was.
+
+[knock]
+
+I turned the radio off. I've never told anyone that before. I turned it off, and I drove home without a lamp, and I was a stone.
+
+# What the Welder Saw | 371 m
+
+It should have taken me three hours to get back. It took less than two.
+
+I noticed that. I was in no state to notice much, but I'm careful about distances. I'd left Low Lantern at three hundred and twenty-four metres. When the pale roof came up out of the dark, and I steered in under the rim with my hands shaking, the dial on the dash said three hundred and seventy-one.
+
+The station had come to meet me.
+
+Nobody asked where Kettle was. Yusra took one look at the empty seat and put her arms round me, and I stood there like a plank. Bram was behind her. He looked at the tin in my hand. I'd brought it back. I don't know why. I held it out to him.
+
+"There's a log," I said. "He wrote it to you. He said not to come."
+
+Bram took the tin. He nodded several times, as if I was telling him the way to a railway station.
+
+"You knew," I said.
+
+"I'd wondered," he said.
+
+"Yusra," I said. I didn't take my eyes off him. "You asked me to look at the feet. There's cement on them. It isn't ours. It's got finger marks in it. It's the same stuff that's holding the Marigold down."
+
+I heard her breathe in.
+
+"I think you'd better tell me the rest of it," I said. "I've seen what's outside. I'd like to know what's under the floor."
+
+She'd worked it out long before. She just hadn't had a welder. She fetched her notebook and laid it on the galley table and turned the pages for me, and her voice hardly wobbled at all.
+
+There's a kind of crab on Earth, she said, that dresses up. It's called a decorator. It picks up bits of weed and shell and sponge, and glues them on to its back, and walks about looking like a piece of the sea floor. It's particular about it. It'll move a piece till it sits right. It takes things off if it goes off them. And when it molts, and it has to start again with a bare new back, it goes to its old shell, and picks off all its favourite things, and puts them on again.
+
+"There's one kind," said Yusra, "that keeps the whole shell."
+
+The pump hiccuped. Above us, the great pale roof went up into the dark.
+
+"Three hundred and ten metres," I said. "Three hundred and eleven. Three hundred and thirteen."
+
+"The gauge was never broken."
+
+"We're not on the bottom."
+
+"No," said Yusra. "I don't think we've been on the bottom for about a year and a half. I think he came back for his coat one night while we were asleep, and he found something shiny inside it. So he didn't eat it. He picked it up, and put it on."
+
+I looked at the floor. It was just a floor, green tile, with a chip out of it by the stove. I thought of all the times I'd felt that deep slow thud come up through my boots, and I'd told myself it was the pump. I took off my glove and got down on my knees and laid my palm on the tile.
+
+I waited. It was nearly a minute.
+
+Then something moved, a long way down. It was slow and heavy, and it was warm.
+
+"That's its heart," I said.
+
+"Yes," said Yusra.
+
+***
+
+It was a while before I could get to the last bit. I had to go at it from the side.
+
+"Bram," I said. "When you first heard me. When I was reading out the names. How long had you been listening?"
+
+He was sitting with the tin in front of him. He had lined it up with the edge of the table.
+
+"How long, Bram?"
+
+"Since the start," he said. "About nine hours."
+
+"Why didn't you answer?"
+
+"I was trying not to." He was crying, in the plain way that old men do, without doing anything about it. "It picks at us, Pike. When it gets bored. It had started to pick at the mast, and it had a leg off, and Yusra was asleep in that end cabin. But it's always better after there's something new. If there's something new to look at, it leaves us be for months. We had the landing craft, and that was a good long while. And then we had the sled." He wiped his nose on his wrist. "I heard you up there, with your names. I sat on my hands for nine hours. I want you to know I did try."
+
+I remembered what he'd said to me, in that kind, tired, bedside voice. We've got lights, we've got air, and we've got soup.
+
+"The other four pods," I said. "The ones you heard on the radio."
+
+Bram straightened the tin.
+
+"I told them all to keep their lamps off," he said. "I did tell them that."
+
+# Something Boring | 498 m
+
+It was going down.
+
+It had been wandering downhill for months, a metre here and a metre there. Now it had made up its mind. We watched the needle move. Four hundred. Four hundred and twenty. The legs of the station groaned, and one of the empty bunks folded up with a bang.
+
+"It's stopped eating," said Yusra. "It's getting restless, and it's walking down to somewhere deep. It's going to do it again. It's going to molt." She pushed her glasses up. "It'll go into the trench with the others."
+
+"Others," I said.
+
+"You saw the notches on the reef. Six and a gap, six and a gap. I've counted the spacings from the survey maps. No two sets match." She said it very gently. "It's not a he, Pike. It's a population."
+
+"What are we rated for?"
+
+"Six hundred," said Bram, from the corner. It was the first thing he'd said in an hour. "I'd not like to see her at five fifty."
+
+So that was the sum, and I did it the way Kettle would have, with my lips moving. We had perhaps three hours. We were glued by the feet to the back of something the size of a town. Below us was a trench full of its relations.
+
+I thought about what it wanted. That's all any animal is, my gran used to say. You find out what it wants, and what it can't be bothered with.
+
+"You said it takes things off," I said. "If it goes off them."
+
+Yusra stopped writing.
+
+"What does it go off?"
+
+"Things that rot," she said slowly. "Things that stop being bright. In the tanks, if I give them a glass bead, they'll wear it for a year. If I paint the bead black, they pick it off in a night. They just drop it."
+
+"And if it dropped us?"
+
+"We'd float," said Bram.
+
+We both turned round.
+
+"She's full of air," he said. "It's only the bolts that hold her down. The bolts, and whatever that muck is. Cut her loose, and she'd go up like a cork." There was something new in his face, or something old that I hadn't met. "She was always a good station."
+
+***
+
+We made ourselves boring.
+
+It's harder than you'd think. We turned off the lamps, the pump and the heater. We turned off the stove light and the little green eye on the freezer. Yusra put her watch in a sock. I went down in the lock with my torch turned as low as it would go, and I cut every bolt on every foot, five legs out of six. I left the last by a thread to keep us steady. The collars I couldn't cut. Those were for it to deal with.
+
+Then we sat on the galley floor in the pitch dark with a blanket round the three of us. The cold came in. We could hear the hull shrinking. I could hear Yusra counting under her breath, and somewhere in the high four hundreds, she stopped.
+
+It had noticed.
+
+[knock]
+
+It knocked on the lock. It knocked on the lab. It went along us from one end to the other, thoughtfully, the way you'd shake a dead torch. Then something scraped on the galley window. I couldn't see it. I could only see that the dark outside the glass had got thicker. It stayed there. It was looking in to see where its lights had gone.
+
+I don't know how long that was. I held Yusra's hand. The glass creaked. It pushed at us a little, and let go, and pushed again. One of the collars cracked like a branch.
+
+It's working, I thought. Go on. Go off us. We're dull. We're rubbish. Throw us away.
+
+Then it stopped pushing. It waited. And very lightly, with that terrible patience, it began to pick. It started at the end cabin. It wasn't throwing us away. It was opening us up, to see if it could mend us.
+
+The end cabin went with a sound like a paper bag. The door slammed down on its spring and held. Yusra had my hand so tight that I felt the bones move.
+
+"It wants to know what's wrong," Bram said, quite softly, next to my ear. "It won't leave off till it knows. It wants its light."
+
+I felt the blanket lift on that side.
+
+"Bram," I said. "Sit down."
+
+"I'll not be a minute, love."
+
+I heard him go along the tube with his hand on the wall. I heard the locker, and the clink of the big old helmet. He was talking all the while under his breath. I listened hard, and I realised that he was doing the football scores. He was making them up.
+
+The lock cycled. Then every lamp on that suit came on at once, chest and shoulders and helm, and the galley filled with moving gold light. I saw what was at the window. I saw all of it that would fit.
+
+I'm not going to tell you about it. I've tried, and it only makes people laugh, or it makes them stop sleeping.
+
+The light went off across the shell, small and steady. He didn't run the way Kettle had. He walked, like a man going to meet somebody off a train. The radio on the wall clicked on by itself.
+
+[radio: Bram] Here I am, then. Here I am, you daft great thing. Come and look at me. Leave them be. They're nothing. They're only stones.
+
+The dark at the window turned, and followed him.
+
+As it turned, its elbow, or whatever you would call it, brushed against Low Lantern, the way you'd knock a dead bulb off a table.
+
+The last bolt broke. We began to fall. It took me a moment to understand that we were falling up.
+
+# Surface | 0 m
+
+We came up out of the sea like a whale, and fell back, and rolled, and floated.
+
+I got the top hatch open and stuck my head out, and there was air. It was warm, and it smelled of salt and rain. It was night. I hadn't known there would be so many stars. I pulled Yusra up beside me, and we lay on the roof of Low Lantern with our arms spread out and didn't say anything for an hour. There was still a sunflower on the airlock. It was only a bit scratched.
+
+The end cabin was gone, and we were low in the water on that side, but she floated. She was always a good station.
+
+When the sun came up we saw the reef, far off, a long gold stain under the water. The sea was flat. There was no land, not anywhere. There was only the two of us, and a teapot, and one working radio.
+
+"We ought to turn on the beacon," Yusra said.
+
+"Yes," I said.
+
+Neither of us moved.
+
+We talked it over that whole day, in low voices, the way you would in a library. We had water for nine days, or eleven if we were careful. A beacon would bring help, if there was any help. A beacon makes a noise, though, and it has a light on it. We were a hollow thing full of air, floating on top of a very deep sea. In the end, we thought we'd wait and see if we could bear it.
+
+It turned out that we could bear quite a lot. We fished. We lay in the shade of the mast. Yusra told me about her sister in Amman. I told her about my gran. At night we sat in the dark with our knees touching, and nothing knocked, and by the sixth night I had nearly begun to believe in the rest of my life.
+
+On the seventh night, the radio spoke.
+
+[radio: Halloran] Low Lantern, Low Lantern, this is the rescue tender Halloran. We picked up the Marigold's distress call and we've just made orbit. Is anyone receiving?
+
+I had thought I had no crying left in me. Yusra was laughing with both hands over her mouth. I was scrabbling at the set, trying to find the key with fingers that had gone stupid.
+
+[radio: Halloran] Low Lantern, stand by, we're coming down to you. We have two hundred berths and a hot kitchen. We can see you from up here. You're lit up like a town.
+
+I stopped with my thumb on the key.
+
+Yusra had stopped laughing.
+
+We looked at one another. I could only just make her out. There were the stars, and there was the shine of them on her glasses, and there was nothing else. We hadn't lit so much as a match in seven days.
+
+I stood up and turned round, slowly.
+
+It was a long way off, to the west, over the deep water. It lay right along the edge of the world, warm and yellow. There were rows and rows of little square windows. There must have been hundreds. There were masts with lamps on them, and strings of green and white, and it was so pretty. It looked like a harbour on a holiday. It looked like the place you've been trying to get to all your life.
+
+I counted the clusters. Six, and a gap. Then six more.
+
+It had come up to the top. They all had.
+
+[radio: Halloran] That's a hell of a base you've got down there, Low Lantern. We're reading your signal loud and clear. We're about twenty minutes out. Nice to hear a friendly voice.
+
+"What voice?" Yusra whispered. "Pike. Whose voice?"
+
+I turned the dial. I only had to move it a hair. There he was, warm and tired and kind, the sort of voice you'd want beside a hospital bed.
+
+[radio: Bram] Here I am, then. Here I am. Come and look at me. Here I am, then. Here I am.
+
+There was a little click at the end, just before it went round again.
+
+I don't know how they do it. Yusra thinks it's only the suit radio, stuck on, fed by the same warm wire that fed the windows. She thinks they don't mean anything by it. They find a thing that brings more things, and they keep it. I expect she's right. She generally is.
+
+I've had a good deal of time to think about what I did next. It only took a second or so to do.
+
+You see, I could have been a stone. We were dark, and we were dull, and we were a long way from the lights. The Halloran would have gone down to that lovely harbour, with her two hundred berths and her hot kitchen, and it would've been busy for months. There'd have been something new to look at. We'd have been left alone. I knew exactly what Bram had known. I'd got to the end of the same nine hours.
+
+I found the main switch with my hand. I turned on every light we had.
+
+Then I picked up the radio, and I pressed the key, and I talked in the loudest voice I've got.
+
+"Halloran," I said. "This is Pike. Look south. The small one. The small light, on its own, that's us. Everything else down there is lying to you. Do not land. Pull up. Pull up now."
+
+There was a long hiss. Far away along the edge of the sea, all those pretty windows had stopped moving. Then, row by row, they began to turn round.
+
+Yusra sat down next to me on the warm roof, in all that light. She took hold of my hand. We looked up, and we waited to see which of them would reach us first.
+
+And under us, quite gently, like somebody at the door of a very large house.
+
+[knock]
