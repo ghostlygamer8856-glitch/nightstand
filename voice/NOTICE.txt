@@ -1,0 +1,8 @@
+Built-in narrator
+-----------------
+Voice model: Supertonic 2, Copyright (c) Supertone Inc. Sample code MIT; model weights released under the BigScience Open RAIL-M License
+(https://huggingface.co/Supertone/supertonic-2/blob/main/LICENSE). The license's use restrictions (Attachment A) travel with these files:
+among others, no impersonating people without consent, no deceiving people about what is machine generated, nothing unlawful or harmful.
+Changes: the weights are the 8-bit quantized ONNX files made by the k2-fsa sherpa-onnx project, cut into parts so a page can load them.
+Runtime: onnxruntime-web 1.22.0, Copyright (c) Microsoft Corporation, MIT License.
+Speech from this narrator is machine generated.
