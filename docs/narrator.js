@@ -1,11 +1,11 @@
 // Casting (who says which words, in which voice) and the bridge to the built-in narrator in voice/worker.js.
 const NARRATORS=[['Sable',4],['June',0],['Ada',3],['Mara',2],['Poppy',1],['Theo',5],['Jude',8],['Otis',7],['Hollis',9],['Boone',6]];/* name, voice number; 0-4 women, 5-9 men */
 const Voice=(()=>{
-  let w=null,ready=null,n=0;const wait=new Map(),V={state:'off',progress:0,rtf:1,steps:5};
+  let w=null,ready=null,n=0;const wait=new Map(),V={state:'off',progress:0,rtf:.8,steps:6};
   V.setup=on=>ready||(ready=new Promise((ok,no)=>{V.state='loading';try{w=new Worker('voice/worker.js')}catch(e){V.state='bad';ready=null;return no(e)}
     const bad=e=>{V.state='bad';wait.forEach(x=>x[1](e));wait.clear();no(e)};
     w.onerror=e=>bad(Error(e.message||'worker'));
-    w.onmessage=({data:m})=>{if(m.progress!=null){V.progress=m.progress;V.on?.(m.progress)}else if(m.ready){V.state='ready';ok()}else if(m.fail)bad(Error(m.fail));else{const x=wait.get(m.id);wait.delete(m.id);if(!x)return;if(m.err)x[1](Error(m.err));else{const d=m.pcm.length/m.sr;V.rtf=V.rtf*.7+m.took/1000/d*.3;V.steps=V.rtf<.28?8:V.rtf<.62?6:V.rtf<.95?5:4;x[0](m.pcm)}}};
+    w.onmessage=({data:m})=>{if(m.progress!=null){V.progress=m.progress;V.on?.(m.progress)}else if(m.ready){V.state='ready';ok()}else if(m.fail)bad(Error(m.fail));else{const x=wait.get(m.id);wait.delete(m.id);if(!x)return;if(m.err)x[1](Error(m.err));else{const d=m.pcm.length/m.sr;V.rtf=V.rtf*.7+m.took/1000/d*.3;V.steps=V.rtf<.35?10:V.rtf<.7?8:V.rtf<.95?6:5;x[0](m.pcm)}}};
     w.postMessage({load:1})}));
   V.say=(text,voice,speed,job,seed)=>new Promise((ok,no)=>{const id=++n;wait.set(id,[ok,no]);w.postMessage({id,job,text,voice,speed,steps:V.steps,seed})});
   V.drop=job=>w?.postMessage({drop:job});
@@ -18,6 +18,8 @@ const Cast=(()=>{
   const auto=(text,narr)=>{const c={},re=new RegExp(`(?:["”’]\\s+(?:${SAY})\\s+([A-Z][a-z]+)|["”]\\s+([A-Z][a-z]+)\\s+(?:${SAY}))`,'g');let m;while(m=re.exec(text)){const n=m[1]||m[2];if(!/^(He|She|It|They|I|We|The|Then|And|But|You)$/.test(n))c[n]=(c[n]||0)+1}
     const f=[1,3,2,0,4].filter(v=>v!==narr),h=[5,8,7,6,9].filter(v=>v!==narr),o={};
     Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,10).forEach(([n])=>{let s=0,x;const near=new RegExp(`\\b${n}\\b[^\\n]{0,90}`,'g');while(x=near.exec(text))s+=(x[0].match(/\b(she|her)\b/gi)||[]).length-(x[0].match(/\b(he|his|him)\b/gi)||[]).length;const list=s>0?f:h;o[n]=list[0];list.push(list.shift())});return o};
+  /* "Ana f, Tom m, Pip child" -> a voice each */
+  const people=(line,narr)=>{const f=[3,2,0,4,1].filter(v=>v!==narr),h=[5,8,7,6,9].filter(v=>v!==narr),o={he:[]};for(const x of(line||'').split(',')){const m=/^\s*(.+?)\s+(f|m|child)\s*$/i.exec(x);if(!m)continue;const k=m[2].toLowerCase();if(k==='child')o[m[1]]=1;else{const l=k==='f'?f:h;o[m[1]]=l[0];l.push(l.shift())}}return Object.keys(o).length>1?o:null};
   /* paras: [{units:[text...], who}] -> for each unit, [{x,v,radio}] */
   const chapter=(paras,cast,narr,full)=>{const names=Object.keys(cast||{}).filter(n=>typeof cast[n]==='number').sort((a,b)=>b.length-a.length).map(n=>({n,v:cast[n],a:new RegExp(`\\b(?:${SAY})\\b[^.?!"“”]{0,22}\\b${rx(n)}\\b`),b:new RegExp(`\\b${rx(n)}\\b(?: \\w+ly)?,? (?:${SAY})\\b`),s:new RegExp(`(?:^|[.!?] )(?:The |the )?${rx(n)}\\b`),any:new RegExp(`\\b${rx(n)}\\b`)}));
     const last={he:null,she:null,it:null};let recent=[],gap=9;const sex=p=>(cast.it||[]).includes(p.n)?'it':(cast.he||[]).includes(p.n)?'he':p.v<5?'she':'he';
@@ -35,5 +37,5 @@ const Cast=(()=>{
       if(who&&who!=='me')last[sex(who)]=who;
       const v=who&&who!=='me'?who.v:narr;let open=false;
       return P.units.map(u=>{const o=[];let b='';const put=()=>{const x=b.trim();b='';if(!/[\p{L}\p{N}]/u.test(x)){if(o.length&&x)o[o.length-1].x+=x;return}const z=open?v:narr,l=o[o.length-1];if(l&&l.v===z)l.x+=' '+x;else o.push({x,v:z})};
-        for(const ch of u){if(ch==='“'||(ch==='"'&&!open)){put();open=true}else if(ch==='”'||(ch==='"'&&open)){put();open=false}else b+=ch}put();return o})})};
-  return{auto,chapter}})();
+        for(const ch of u){if(ch==='“'||(ch==='"'&&!open)){put();open=true}else if(ch==='”'||(ch==='"'&&open)){put();open=false}else b+=ch}put();return o.length&&o.every(z=>z.x.length>=38)?o:[{x:u,v:o.length===1&&u.length>=30?o[0].v:narr}]})})};
+  return{auto,people,chapter}})();
