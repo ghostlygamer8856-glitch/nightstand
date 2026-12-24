@@ -13,6 +13,7 @@
 @font-face{font-family:"Saira Stencil One";src:url(fonts/stencil.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Dela Gothic One";src:url(fonts/dela.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Caprasimo";src:url(fonts/caprasimo.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"East Sea Dokdo";src:url(fonts/dokdo.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Oswald";src:url(fonts/oswald.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:"Saira";src:url(fonts/saira500.woff2) format("woff2");font-weight:100 500;font-display:swap}
 @font-face{font-family:"Saira";src:url(fonts/saira600.woff2) format("woff2");font-weight:501 900;font-display:swap}
@@ -45,6 +46,7 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke
 .pane h2[data-f="Dela Gothic One"]{font-size:clamp(38px,11.5vw,88px);line-height:1}
 .pane h2[data-f="Caprasimo"]{font-size:clamp(50px,15vw,104px);line-height:.96}
 .pane h2[data-f="Oswald"]{font-size:clamp(66px,20vw,128px);font-weight:600}
+.pane h2[data-f="East Sea Dokdo"]{font-size:clamp(104px,31vw,230px);line-height:.72}.pane.a h2[data-f="East Sea Dokdo"]{position:absolute;left:0;right:0;top:calc(var(--st) + 86px)}.ep{font-weight:600;font-size:17px;margin-top:14px;color:var(--l);text-shadow:0 1px 8px #000}.ep+p{margin-top:4px}
 .pane h2.long{font-size:clamp(40px,11vw,80px)!important;line-height:1}
 .pane p{margin:10px 0 16px;font-size:17px;line-height:1.45;max-width:34ch;text-shadow:0 1px 10px #000a}
 .pane.b p{font:400 18px/1.55 Literata,Georgia,serif;max-width:42ch;margin:0 0 14px}
@@ -70,7 +72,7 @@ body.lib.shelf #shelf{display:block}body.shelf #feed{visibility:hidden}
 #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px 14px}
 .cell{position:relative}.cov{display:block;width:100%;aspect-ratio:3/4;padding:0;border-radius:14px;overflow:hidden;position:relative;background:#141c20}
 .cov canvas{position:absolute;inset:0;width:100%;height:100%}.cov::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(#0000,#000b)}
-.cov span{position:absolute;z-index:1;left:12px;right:50px;bottom:13px;text-align:left;color:#fff;font-size:27px;line-height:1}.cov span[data-f="Six Caps"]{font-size:52px;line-height:.9}.cov span[data-f="Dela Gothic One"]{font-size:18px;line-height:1.1}.cov span[data-f="Caprasimo"]{font-size:23px}.cov span.long{font-size:18px!important;line-height:1.1}
+.cov span{position:absolute;z-index:1;left:12px;right:50px;bottom:13px;text-align:left;color:#fff;font-size:27px;line-height:1}.cov span[data-f="Six Caps"]{font-size:52px;line-height:.9}.cov span[data-f="Dela Gothic One"]{font-size:18px;line-height:1.1}.cov span[data-f="Caprasimo"]{font-size:23px}.cov span[data-f="East Sea Dokdo"]{font-size:42px;line-height:.74}.wide1 .cov span[data-f="East Sea Dokdo"]{font-size:72px}.cov span.long{font-size:18px!important;line-height:1.1}
 .cov i{position:absolute;z-index:1;left:0;bottom:0;height:4px;background:var(--l)}
 .pl{position:absolute;right:6px;bottom:33px;width:44px;height:44px;border-radius:50%;background:var(--l);color:#0b1214;padding:0;z-index:2}.pl svg{width:22px;height:22px;fill:currentColor;display:block;margin:auto}
 .wide1 .cov{aspect-ratio:16/8}.wide1 .cov span{font-size:34px}.wide1 .cov span[data-f="Six Caps"]{font-size:76px}.wide1 .cov span[data-f="Dela Gothic One"]{font-size:26px}.wide1 .cov span[data-f="Caprasimo"]{font-size:32px}.wide1 .cov em{position:absolute;z-index:1;left:13px;top:11px;font:600 14px Saira,sans-serif;color:#fff;text-shadow:0 1px 6px #000}.wide1 .pl{bottom:8px;right:10px;width:54px;height:54px}
@@ -93,6 +95,8 @@ body.lib.shelf #shelf{display:block}body.shelf #feed{visibility:hidden}
 .hd .num.w{font-size:clamp(56px,18vw,104px)}
 .hd h2{font:400 32px/1.08 var(--face),Impact,sans-serif;margin-top:14px;color:var(--ink);text-wrap:balance}
 :root[data-face="Six Caps"] .hd .num{font-size:clamp(120px,40vw,210px)}:root[data-face="Six Caps"] .hd h2{font-size:60px}
+
+:root[data-face="East Sea Dokdo"] .hd .num{font-size:clamp(104px,34vw,190px);line-height:.8}:root[data-face="East Sea Dokdo"] .hd .num.w{font-size:clamp(84px,26vw,150px)}:root[data-face="East Sea Dokdo"] .hd h2{font-size:52px;line-height:.86}:root[data-face="East Sea Dokdo"] #flow .end h2{font-size:84px}
 .hd span{font:450 15px/1.4 Saira,sans-serif;color:var(--dim);display:block;margin-top:8px}
 #flow .hd+p,#flow .sc+p,#flow .kn+p,#flow .ra,#flow .ra+p{text-indent:0}
 #flow .ra{font:450 .94em/1.55 Saira,sans-serif;color:var(--lamp);margin:.8em 0;hyphens:none}#flow .ra+.ra{margin-top:0}
@@ -153,6 +157,7 @@ body.drop::after{content:"Drop your story here";position:fixed;inset:12px;z-inde
 #black span{transition:opacity 2s 2.5s}#black.fade span{opacity:0}
 </style>
 <dialog id="dToc" aria-label="Chapters"><div><h2>Chapters</h2><div class="list" id="toc"></div><div class="list" id="marks"></div></div></dialog>
+<dialog id="dEps" aria-label="Episodes"><div><h2 id="epTitle"></h2><div class="list" id="eps"></div></div></dialog>
 <dialog id="dLook" aria-label="Reading settings"><div><h2>Reading and voice</h2><p>Text size</p><div class="set"><button id="sMinus" style="font-size:15px">A</button><button id="sPlus" style="font-size:24px">A</button></div><p>Colours</p><div class="set" id="looks"><button data-l="deep">Story</button><button data-l="ember">Ember</button><button data-l="paper">Paper</button></div><p>Speed</p><div class="set" id="speeds"><button data-v="0.85">0.85×</button><button data-v="1">1×</button><button data-v="1.15">1.15×</button><button data-v="1.3">1.3×</button></div><p>Voice for this story. Tap one to hear it</p><div class="set" id="voices"></div><div id="fullBox"><p>Give long lines to the characters</p><div class="set" id="fullSet"><button data-f="">Off, one voice</button><button data-f="1">On</button></div></div><p>Background sound</p><div class="set" id="seaSet"><button data-s="">Off</button><button data-s="1">On</button></div></div></dialog>
 <dialog id="dVoice" aria-label="Set up the built-in voice"><div><h2>Set up the built-in voice</h2><p style="font-size:16px;margin-bottom:14px">This voice reads on your device, so it can read any story you add. It’s a one-time 84 MB download, so Wi-Fi is best. It’s already on its way.</p><div class="load"><i id="vBar"></i></div><button class="wide" id="vGo">Play when it’s ready</button><button class="wide plain" id="vRec" hidden>Play the recording instead</button></div></dialog>
 <dialog id="dHold" aria-label="This sentence"><div><p id="hText" style="font:400 17px/1.5 Literata,serif;color:var(--ink);margin-bottom:14px"></p><button class="wide" id="hPlay">Play from here</button><button class="wide plain" id="hMark">Bookmark it</button><button class="wide plain" id="hCopy">Copy</button></div></dialog>
@@ -164,15 +169,15 @@ body.drop::after{content:"Drop your story here";position:fixed;inset:12px;z-inde
 <h2>Get one from Claude</h2><label for="fWish">What should it be about?</label><textarea id="fWish" style="min-height:84px" placeholder="A lighthouse keeper who hears a second lighthouse"></textarea><div class="set" id="lens2"><button data-n="3">Short</button><button data-n="5" class="on">Medium</button><button data-n="8">Long</button></div><a class="btn wide" id="bClaude" href="https://claude.ai/new" target="_blank" rel="noopener">Ask Claude</a><button class="wide plain" id="bCopy">Copy the instructions instead</button><p style="margin-top:8px">Claude gives you a file in the right format. Save it, then choose it above.</p></div>
 <div id="tAsk"><label for="fIdea">What's it about?</label><textarea id="fIdea" placeholder="Two brothers with powers who hate each other get stuck in the same storm"></textarea><p>Length</p><div class="set" id="lens"><button data-n="3">Short</button><button data-n="5" class="on">Medium</button><button data-n="8">Long</button></div></div>
 <div id="tOwn" hidden><label for="fName">Title</label><input class="t" id="fName" autocomplete="off"><label for="fText">Story</label><textarea id="fText" style="min-height:180px" placeholder="Paste it here. Lines like “Chapter One” start new chapters."></textarea><label for="fFile">Or pick a .txt file</label><input class="t" id="fFile" type="file" accept=".txt,.md,text/plain"></div>
-<div id="coverBox"><p>Cover</p><div class="set" id="covers"><button data-c="" class="on">Pick for me</button><button data-c="deep">Deep sea</button><button data-c="snow">Snow</button><button data-c="city">City</button><button data-c="lake">Lake</button><button data-c="dawn">Heist</button><button data-c="space">Space</button><button data-c="forest">Forest</button></div></div>
+<div id="coverBox"><p>Cover</p><div class="set" id="covers"><button data-c="" class="on">Pick for me</button><button data-c="deep">Deep sea</button><button data-c="snow">Snow</button><button data-c="city">City</button><button data-c="lake">Lake</button><button data-c="dawn">Heist</button><button data-c="space">Space</button><button data-c="forest">Forest</button><button data-c="antlers">Antlers</button></div></div>
 <button class="wide" id="bMake">Write it</button><p id="addNote" style="margin:12px 0 0"></p></div></dialog>
 <dialog id="dDel" aria-label="Delete story"><div><h2>Delete this story?</h2><p id="delName" style="margin-bottom:14px"></p><div class="set"><button id="delNo">Keep it</button><button id="delYes" style="color:#ff8b7a">Delete it</button></div></div></dialog>
 <div id="black" hidden><span>Tap anywhere to turn the screen back on</span></div>
 <audio id="au" preload="auto"></audio><audio id="sea" loop preload="none"></audio>
 
-<script src="scenes.js?v=f6e717b6"></script>
+<script src="scenes.js?v=bc80ed9c"></script>
 <script src="library.js"></script>
-<script src="story.js?v=f6e717b6"></script>
-<script src="narrator.js?v=f6e717b6"></script>
-<script src="app.js?v=f6e717b6"></script>
+<script src="story.js?v=bc80ed9c"></script>
+<script src="narrator.js?v=bc80ed9c"></script>
+<script src="app.js?v=bc80ed9c"></script>
 </body></html>

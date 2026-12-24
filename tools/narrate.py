@@ -18,7 +18,7 @@ MODEL = 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-fil
 SR = 24000
 VOICES = dict(heart='af_heart', bella='af_bella', nicole='af_nicole', sarah='af_sarah', aoede='af_aoede', kore='af_kore', emma='bf_emma',
               isabella='bf_isabella', michael='am_michael', fenrir='am_fenrir', puck='am_puck', onyx='am_onyx', george='bm_george', fable='bm_fable', lewis='bm_lewis')
-SCENES = ('deep', 'snow', 'city', 'lake', 'dawn', 'space', 'forest')
+SCENES = ('deep', 'snow', 'city', 'lake', 'dawn', 'space', 'forest', 'antlers')
 NUM = 'One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen Seventeen Eighteen Nineteen Twenty'.split()
 
 
@@ -40,6 +40,11 @@ def parse(text):
                 chapters.append(dict(t='', m='', b=[]))
             t = ' '.join(para).strip()
             c = chapters[-1]['b']
+            v = re.fullmatch(r'\[voice:\s*(\w+)\]', t, re.I)
+            if v:
+                chapters[-1]['v'] = v[1]
+                para.clear()
+                return
             r = re.match(r'\[(knock|radio:?\s*([^\]]*))\]\s*(.*)', t, re.S | re.I)
             if r and r[1].lower() == 'knock':
                 c.append(('k', '', ''))
@@ -140,12 +145,15 @@ def record(s, workers):
         if '=' in part:
             a, b = part.split('=', 1)
             radio[a.strip().lower()] = VOICES.get(b.strip().lower(), 'bm_george')
-    of = lambda b: (voice, pace) if b[0] == 'p' else (radio.get(b[1].lower(), 'bm_george'), .95)
-    heads = [[f'{h.get("title", id)}.']] if s['ch'] else []
-    lines = []
+    lines, count = [], 0
     for n, c in enumerate(s['ch']):
-        c['say'] = ([f'{h.get("title", id)}.'] if n == 0 else []) + ([f'Chapter {NUM[n] if n < 20 else n + 1}.'] if len(s['ch']) > 1 and not re.match('(chapter|epilogue|prologue)', c['t'], re.I) else []) + ([c['t'] + '.'] if c['t'] else [])
-        lines += [(voice, pace, x) for x in c['say']]
+        me = c['me'] = VOICES.get(c.get('v', '').lower(), voice)
+        of = c['of'] = lambda b, me=me: (me, pace) if b[0] == 'p' else (radio.get(b[1].lower(), 'bm_george'), .95)
+        plain = not re.match('(chapter|epilogue|prologue)', c['t'], re.I)
+        count += not re.match('(epilogue|prologue)', c['t'], re.I)
+        number = NUM[count - 1] if 0 < count <= 20 else count
+        c['say'] = ([f'{h["series"]}.'] if n == 0 and h.get('series') else []) + ([f'{h.get("title", id)}.'] if n == 0 else []) + ([f'Chapter {number}.'] if len(s['ch']) > 1 and plain else []) + ([c['t'] + '.'] if c['t'] else [])
+        lines += [(me, pace, x) for x in c['say']]
         for b in c['b']:
             if b[0] in 'pr':
                 lines += [(*of(b), x) for x in split(b[2])]
@@ -187,8 +195,8 @@ def record(s, workers):
             T += len(a) / SR
         t1 = T
         for i, x in enumerate(c['say']):
-            add(get(voice, pace, x))
-            add(sil(1.1 if n == 0 and i == 0 else .5))
+            add(get(c['me'], pace, x))
+            add(sil(1.1 if n == 0 and i < len(c['say']) - 1 else .5))
         t2 = T
         add(sil(.8))
         for q, b in enumerate(c['b']):
@@ -207,7 +215,7 @@ def record(s, workers):
             else:
                 for x in split(b[2]):
                     a = T
-                    w = get(*of(b), x)
+                    w = get(*c['of'](b), x)
                     add(on_radio(w) if b[0] == 'r' else w)
                     B.append([b[0], q, x, round(a, 2), round(T, 2)] + ([b[1]] if b[0] == 'r' else []))
                     add(sil(.12 / pace))
@@ -219,7 +227,7 @@ def record(s, workers):
             sf.write(f.name, x, SR, subtype='PCM_16')
             subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', f.name, '-ac', '1', '-b:a', '56k', '-write_xing', '1', os.path.join(DOCS, name)], check=True)
         mark, _, unit = c['m'].partition(' ')
-        out.append({'t': c['t'] or 'The story', 'm': mark or str(n + 1), **({'u': unit} if unit else {}), 'a': name + '?v=' + s['hash'][:6], 'len': round(len(x) / SR, 1), 'h': [round(t1, 2), round(t2, 2)], 'b': B})
+        out.append({'t': c['t'] or 'The story', 'm': mark or str(n + 1), **({'u': unit} if unit else {}), **({'v': c['v']} if c.get('v') else {}), 'a': name + '?v=' + s['hash'][:6], 'len': round(len(x) / SR, 1), 'h': [round(t1, 2), round(t2, 2)], 'b': B})
         print(f'  {id}: chapter {n + 1} is {len(x) / SR / 60:.1f} min', flush=True)
     save(s, out)
 
@@ -242,7 +250,7 @@ def shelf():
             continue
         b = json.load(open(book_file(s['id']), encoding='utf-8'))
         row = dict(id=s['id'], title=h.get('title', s['id'].replace('-', ' ').title()), hook=h.get('hook', ''), blurb=h.get('blurb', ''), scene=h.get('cover', 'forest').lower() if h.get('cover', '').lower() in SCENES else 'forest',
-                   voice=h.get('voice', 'Heart'), people=h.get('people', ''), file=f'books/{s["id"]}.json?v={b["hash"][:6]}', count=len(b['ch']), mins=round(sum(c.get('len', 300) for c in b['ch']) / 60), added=b['added'])
+                   voice=h.get('voice', 'Heart'), **({'series': h['series'], 'season': int(h.get('season', 1)), 'episode': int(h.get('episode', 1))} if h.get('series') else {}), people=h.get('people', ''), file=f'books/{s["id"]}.json?v={b["hash"][:6]}', count=len(b['ch']), mins=round(sum(c.get('len', 300) for c in b['ch']) / 60), added=b['added'])
         rows.append((float(h.get('order', 0)), -b['added'], row))
     rows.sort(key=lambda r: r[:2])
     with open(os.path.join(DOCS, 'library.js'), 'w', encoding='utf-8') as f:

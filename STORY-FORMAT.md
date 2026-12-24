@@ -31,12 +31,15 @@ Everything above `---` is optional except `title`.
 
 | Line | What it can be |
 |---|---|
-| cover | deep, snow, city, lake, dawn, space, forest |
+| cover | deep, snow, city, lake, dawn, space, forest, antlers |
 | voice | Heart, Bella, Sarah, Nicole (whispery), Emma (British), Isabella (British), Michael, Fenrir, Puck, George (British), Fable (British), Lewis (British) |
 | pace | 0.7 (slow) to 1.3 (fast) |
 | people | who talks, each with f, m or child. Used by the built-in voice when character voices are on |
 | radio | which voice reads each person's radio lines |
+| series, season, episode | puts the story in a series, like `series: Lost Antlers`, `season: 1`, `episode: 2`. A series takes one spot on the shelf |
 | order | a place on the shelf. Leave it off and the newest story goes first |
+
+`[voice: Michael]` on its own line right under a chapter title gives that chapter its own narrator. A chapter called Prologue or Epilogue isn't counted as a chapter number.
 
 `[knock]` on its own line plays three knocks.
 

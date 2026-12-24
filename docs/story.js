@@ -3,7 +3,7 @@ const Story=(()=>{
   const HEAD=/^((?:[A-Za-z ]+:.*\n+)+)-{3,}[ \t]*\n/;
   const parse=raw=>{let body=raw.replace(/\r/g,'').replace(/^[\ufeff \n]+/,'').replace(/^```\w*\n([\s\S]*?)\n```\s*$/,'$1')+'\n';const head={},m=HEAD.exec(body);
     if(m){for(const l of m[1].split('\n')){const i=l.indexOf(':');if(i>0)head[l.slice(0,i).trim().toLowerCase()]=l.slice(i+1).trim()}body=body.slice(m[0].length)}
-    const ch=[];let p=[];const flush=()=>{if(!p.length)return;if(!ch.length)ch.push({t:'',m:'',b:[]});const t=p.join(' ').trim(),b=ch.at(-1).b,r=/^\[(knock|radio:?\s*([^\]]*))\]\s*([\s\S]*)/i.exec(t);p=[];
+    const ch=[];let p=[];const flush=()=>{if(!p.length)return;if(!ch.length)ch.push({t:'',m:'',b:[]});const t=p.join(' ').trim(),b=ch.at(-1).b,v=/^\[voice:\s*(\w+)\]$/i.exec(t);if(v){ch.at(-1).v=v[1];p=[];return}const r=/^\[(knock|radio:?\s*([^\]]*))\]\s*([\s\S]*)/i.exec(t);p=[];
       if(r&&r[1].toLowerCase()==='knock')b.push(['k']);else if(r)b.push(['r',r[3].trim(),r[2].trim()]);else b.push(['p',t.replace(/\*\*?([^*]+)\*\*?/g,'$1')])};
     const loose=!/^#{1,3}\s+\S/m.test(body);
     for(const line of body.split('\n')){const s=line.trim();
@@ -14,7 +14,7 @@ const Story=(()=>{
     /* one huge lump with no chapters: cut it into parts so it's easier to find your place */
     if(c.length===1&&c[0].b.reduce((a,b)=>a+(b[1]||'').length,0)>15000){const o=[];let x=null,n=0;for(const b of c[0].b){if(!x||n>8000){x={t:'Part '+(o.length+1),m:'',b:[]};o.push(x);n=0}x.b.push(b);n+=(b[1]||'').length}c=o}
     return{head,ch:c}};
-  const write=s=>[...['title','hook','blurb','cover','voice','pace','radio','people'].filter(k=>s.head[k]).map(k=>`${k}: ${String(s.head[k]).replace(/\n/g,' ')}`),'---','',...s.ch.flatMap(c=>[`# ${c.t||'Chapter'}${c.m?' | '+c.m:''}`,'',...c.b.flatMap(b=>[b[0]==='s'?'***':b[0]==='k'?'[knock]':b[0]==='r'?`[radio: ${b[2]||''}] ${b[1]}`:b[1],''])])].join('\n');
+  const write=s=>[...['title','hook','blurb','cover','voice','pace','radio','people','series','season','episode'].filter(k=>s.head[k]).map(k=>`${k}: ${String(s.head[k]).replace(/\n/g,' ')}`),'---','',...s.ch.flatMap(c=>[`# ${c.t||'Chapter'}${c.m?' | '+c.m:''}`,'',...(c.v?[`[voice: ${c.v}]`,'']:[]),...c.b.flatMap(b=>[b[0]==='s'?'***':b[0]==='k'?'[knock]':b[0]==='r'?`[radio: ${b[2]||''}] ${b[1]}`:b[1],''])])].join('\n');
   const ask=(idea,n)=>`Write me an original story for my reading app Nightstand, and give it to me as one text file I can download, named like my-story.txt.
 
 What it's about: ${idea||'surprise me with something good for late at night'}
@@ -41,8 +41,9 @@ Normal paragraphs with a blank line between them.
 More story.
 
 Rules for the file:
-- cover is one of: deep (deep sea), snow, city (neon city), lake (moonlit lake), dawn (heist at sunrise), space, forest (dark woods). Pick the closest.
+- cover is one of: deep (deep sea), snow, city (neon city), lake (moonlit lake), dawn (heist at sunrise), space, forest (dark woods), antlers (a deer that stands up on a dark road). Pick the closest.
 - voice is one of: Heart, Bella, Sarah, Nicole (whispery), Emma (British), Michael, Fenrir, Puck, George (British).
+- If different people tell different chapters, give a chapter its own voice with a line like [voice: Michael] right under its title.
 - people lists everyone who talks, each with f, m or child.
 - Each chapter starts with # and a title. *** on its own line is a scene break.
 - A line that comes over a radio, phone or speaker is its own paragraph, starting like this: [radio: Tom] Can anybody hear me?
