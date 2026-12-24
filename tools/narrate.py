@@ -134,6 +134,19 @@ def fetch_model():
             os.replace(p + '.part', p)
 
 
+def text_only(s):
+    """audio: built-in -> no recording, the app's own narrator reads it on the listener's device"""
+    out = []
+    for c in s['ch']:
+        m, _, u = c['m'].partition(' ')
+        out.append({'t': c['t'], 'm': m, **({'u': u} if u else {}), **({'v': c['v']} if c.get('v') else {}), 'b': [[b[0], q, x] for q, b in enumerate(c['b']) for x in (split(b[2]) or [''])]})
+    save(s, out)
+
+
+def built_in(s):
+    return s['head'].get('audio', '').lower().startswith('built')
+
+
 def record(s, workers):
     import numpy as np, soundfile as sf
     from scipy.signal import butter, sosfilt
@@ -265,7 +278,10 @@ def main():
     all = [story(p) for p in sorted(glob.glob(os.path.join(ROOT, 'stories', '*.txt')))]
     todo = [s for s in all if s['ch'] and (needs(s) if '--only' not in a else s['id'] == a[a.index('--only') + 1])]
     if '--list' in a:
-        return print(json.dumps([s['id'] for s in todo]))
+        return print(json.dumps([s['id'] for s in todo if not built_in(s)]))
+    for s in [s for s in all if s['ch'] and built_in(s) and needs(s)]:
+        text_only(s)
+    todo = [s for s in todo if not built_in(s)]
     if todo:
         fetch_model()
     for s in todo:

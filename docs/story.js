@@ -14,7 +14,7 @@ const Story=(()=>{
     /* one huge lump with no chapters: cut it into parts so it's easier to find your place */
     if(c.length===1&&c[0].b.reduce((a,b)=>a+(b[1]||'').length,0)>15000){const o=[];let x=null,n=0;for(const b of c[0].b){if(!x||n>8000){x={t:'Part '+(o.length+1),m:'',b:[]};o.push(x);n=0}x.b.push(b);n+=(b[1]||'').length}c=o}
     return{head,ch:c}};
-  const write=s=>[...['title','hook','blurb','cover','voice','pace','radio','people','series','season','episode'].filter(k=>s.head[k]).map(k=>`${k}: ${String(s.head[k]).replace(/\n/g,' ')}`),'---','',...s.ch.flatMap(c=>[`# ${c.t||'Chapter'}${c.m?' | '+c.m:''}`,'',...(c.v?[`[voice: ${c.v}]`,'']:[]),...c.b.flatMap(b=>[b[0]==='s'?'***':b[0]==='k'?'[knock]':b[0]==='r'?`[radio: ${b[2]||''}] ${b[1]}`:b[1],''])])].join('\n');
+  const write=s=>[...['title','hook','blurb','cover','voice','audio','pace','radio','people','series','season','episode'].filter(k=>s.head[k]).map(k=>`${k}: ${String(s.head[k]).replace(/\n/g,' ')}`),'---','',...s.ch.flatMap(c=>[`# ${c.t||'Chapter'}${c.m?' | '+c.m:''}`,'',...(c.v?[`[voice: ${c.v}]`,'']:[]),...c.b.flatMap(b=>[b[0]==='s'?'***':b[0]==='k'?'[knock]':b[0]==='r'?`[radio: ${b[2]||''}] ${b[1]}`:b[1],''])])].join('\n');
   const ask=(idea,n)=>`Write me an original story for my reading app Nightstand, and give it to me as one text file I can download, named like my-story.txt.
 
 What it's about: ${idea||'surprise me with something good for late at night'}

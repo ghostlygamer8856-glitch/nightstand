@@ -1,5 +1,5 @@
 // Keeps the app opening with no signal, and plays recordings that were saved for offline.
-const V='bc80ed9c',APP='nightstand-app-'+V,AUDIO='nightstand-audio';
+const V='14bc2576',APP='nightstand-app-'+V,AUDIO='nightstand-audio';
 const CORE=['./','index.html',...['scenes.js','story.js','narrator.js','app.js'].map(f=>f+'?v='+V),'library.js','app.webmanifest','icons/192.png','fonts/stencil.woff2','fonts/sixcaps.woff2','fonts/dela.woff2','fonts/caprasimo.woff2','fonts/oswald.woff2','fonts/dokdo.woff2','fonts/saira500.woff2','fonts/saira600.woff2','fonts/literata.woff2'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(APP).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('nightstand-app-')&&n!==APP).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));

@@ -6,6 +6,7 @@ hook: Four friends walk into the woods. The trail behind them is gone.
 blurb: Every road out of this town comes back in the other side. When the bell rings, get underground, turn off the light, and don't answer anyone who calls your name.
 cover: antlers
 voice: Heart
+audio: built-in
 pace: 0.97
 people: Tess f, Nico m, Dre m, Mallory f, Birdie f, Ruth Ann f, Hob m, Garrett m
 ---
