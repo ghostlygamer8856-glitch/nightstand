@@ -37,10 +37,12 @@ Everything above `---` is optional except `title`.
 | audio | `built-in` means don't record it: the app's own narrator reads it live. Leave it out to have it recorded |
 | people | who talks, each with f, m or child. Used by the built-in voice when character voices are on |
 | radio | which voice reads each person's radio lines |
-| series, season, episode | puts the story in a series, like `series: Lost Antlers`, `season: 1`, `episode: 2`. A series takes one spot on the shelf |
+| season | the season number, for a book that comes in episodes |
 | order | a place on the shelf. Leave it off and the newest story goes first |
 
-`[voice: Michael]` on its own line right under a chapter title gives that chapter its own narrator. A chapter called Prologue or Epilogue isn't counted as a chapter number.
+A line like `=== Episode 2: The Name` starts a new episode inside the same book. The chapters after it belong to that episode, and it gets its own title page.
+
+`[voice: Michael]` on its own line right under a chapter title gives that chapter its own narrator. A chapter called Prologue, Epilogue or Interlude isn't counted as a chapter number.
 
 `[knock]` on its own line plays three knocks.
 

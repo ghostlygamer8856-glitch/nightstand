@@ -25,7 +25,7 @@
 :root[data-look=paper]{color-scheme:light;--bg:#edf1ee!important;--ink:#14211f;--dim:#5a6b68;--bar:#dbe3df!important;--lamp:#8a5a00!important;--mark:#b8371b!important}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;overflow:hidden;overscroll-behavior:none}
-body{margin:0;background:var(--bg);color:var(--ink);font:450 15px/1.4 Saira,system-ui,sans-serif;transition:background 1.6s;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:450 15px/1.4 Saira,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px;min-width:44px;padding:0 10px;border-radius:10px;touch-action:manipulation}
 button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--lamp);outline-offset:1px}
 h1,h2{font-weight:400;margin:0}
@@ -86,7 +86,7 @@ body.lib.shelf #shelf{display:block}body.shelf #feed{visibility:hidden}
 #read{position:fixed;inset:0;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;outline:0;user-select:none;-webkit-user-select:none}
 #read::-webkit-scrollbar{display:none}
 .snap{position:absolute;top:0;height:1px;scroll-snap-align:start;scroll-snap-stop:always;pointer-events:none}
-#flow{position:absolute;top:calc(var(--st) + 56px);bottom:calc(var(--sb) + 100px);column-fill:auto;font:400 var(--fs)/1.6 Literata,Georgia,serif;hyphens:auto;-webkit-hyphens:auto}
+#flow{position:absolute;top:calc(var(--st) + 56px);bottom:calc(var(--sb) + 120px);column-fill:auto;font:400 var(--fs)/var(--lh,1.6) Literata,Georgia,serif;hyphens:auto;-webkit-hyphens:auto}
 #flow section{break-before:column;-webkit-column-break-before:always}
 #flow p{margin:0;text-indent:1.4em;orphans:2;widows:2;overflow-wrap:break-word}
 #flow .hd{break-inside:avoid;padding:4vh 0 26px;break-after:avoid}
@@ -104,30 +104,36 @@ body.lib.shelf #shelf{display:block}body.shelf #feed{visibility:hidden}
 .kn i{width:11px;height:11px;border-radius:50%;background:var(--mark)}
 .kn.on i{animation:kn 2.7s .35s}.kn.on i:nth-child(2){animation-delay:1.25s}.kn.on i:nth-child(3){animation-delay:2.15s}
 @keyframes kn{0%{box-shadow:0 0 0 0 var(--mark);transform:scale(1.7)}18%{box-shadow:0 0 0 16px transparent;transform:none}100%{box-shadow:none}}
-.sc{height:3.2em;display:flex;align-items:center;justify-content:center;break-inside:avoid}.sc::before{content:"";width:64px;height:2px;background:var(--dim)}
+.sc{height:3.2em;display:flex;align-items:center;justify-content:center;break-inside:avoid}.sc{gap:16px}.sc i{width:5px;height:5px;border-radius:50%;background:var(--dim)}
 .c.on{background:var(--hi);border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone;box-shadow:0 0 0 3px var(--hi)}
+@media (min-width:700px){#flow p{text-align:justify}#flow .ra{text-align:left}}#flow .dc{float:left;font:400 3.35em/.8 Literata,Georgia,serif;color:var(--mark);padding:.055em .07em 0 0;margin:0}
+#flow .tp .hd{text-align:center;padding-top:25vh}#flow .tp hr{width:64px;height:2px;border:0;background:var(--mark);margin:22px auto}#flow .tp .hd span{font:400 21px/1.4 Literata,Georgia,serif;color:var(--dim);margin:0}#flow .tp .hd h2{margin:0}#flow .tp.first .hd{padding-top:21vh}#flow .tp.first .hd h2{font-size:clamp(88px,27vw,150px);line-height:.74}
+body.curl #read{overflow-x:hidden;scroll-snap-type:none;touch-action:none}#curl{position:fixed;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+#folio{position:fixed;left:0;right:0;bottom:calc(var(--sb) + 26px);text-align:center;font:400 15px Literata,Georgia,serif;color:var(--dim);opacity:0;transition:opacity .25s;pointer-events:none;z-index:1}body.bare:not(.lib) #folio{opacity:1}
 .end{text-align:center;padding-top:24vh}#flow .end h2{font:400 44px/1 var(--face),Impact,sans-serif;color:var(--mark)}#flow .end p{text-indent:0;margin:12px 0 20px;font:450 16px/1.5 Saira,sans-serif;color:var(--dim)}
 .end button{background:var(--bar);height:48px;padding:0 22px;font:600 16px Saira,sans-serif;color:var(--ink)}
-#hd,footer{position:fixed;left:0;right:0;z-index:3;transition:opacity .25s,background 1.6s}
+#hd,footer{position:fixed;left:0;right:0;z-index:3;transition:opacity .25s}
 #hd{top:0;padding:var(--st) 8px 0;height:calc(var(--st) + 50px);display:flex;align-items:center}
 #where{text-align:center;color:var(--dim);font-size:14px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-footer{bottom:0;background:var(--bar);padding:0 10px var(--sb)}
+footer{bottom:0;opacity:.999;background:var(--bar);padding:0 10px var(--sb)}
 footer .row{display:flex;align-items:center;justify-content:space-between;max-width:560px;margin:auto;height:62px}
 #play{width:54px;height:54px;border-radius:50%;background:var(--lamp);color:var(--bar);padding:0}
 #play svg{fill:currentColor;stroke:none;width:26px;height:26px}
-#seek{display:block;width:100%;max-width:560px;margin:0 auto;height:26px;accent-color:var(--lamp);background:none}
+.trk{position:relative;max-width:560px;margin:0 auto}#seek{-webkit-appearance:none;appearance:none;display:block;width:100%;margin:0;height:28px;background:none;cursor:pointer}#seek::-webkit-slider-runnable-track{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--lamp) var(--k,0%),color-mix(in srgb,var(--ink) 24%,transparent) var(--k,0%))}#seek::-moz-range-track{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--lamp) var(--k,0%),color-mix(in srgb,var(--ink) 24%,transparent) var(--k,0%))}#seek::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:var(--lamp);margin-top:-6.5px}#seek::-moz-range-thumb{width:18px;height:18px;border:0;border-radius:50%;background:var(--lamp)}
+#nv{position:absolute;top:7px;width:3px;height:14px;margin-left:-1.5px;border-radius:2px;background:var(--mark);pointer-events:none}.pos{display:flex;justify-content:space-between;max-width:560px;margin:0 auto;padding:0 2px;font-size:14px;line-height:18px;color:var(--ink);font-variant-numeric:tabular-nums}.pos span+span{color:var(--dim)}
 #now{display:none;width:100%;max-width:560px;margin:0 auto;text-align:left;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink);min-height:40px}
-body.lib #seek{display:none}body.lib #now{display:block}body.lib:not(.has) footer{display:none}
+body.lib .trk,body.lib .pos{display:none}body.lib #now{display:block}body.lib:not(.has) footer{display:none}
 body.lib.has{--foot:102px}
 body.bare:not(.lib) #hd,body.bare:not(.lib) footer{opacity:0;pointer-events:none}
-#pill{position:fixed;z-index:4;left:50%;transform:translateX(-50%);bottom:calc(var(--sb) + 100px);background:var(--lamp);color:var(--bar);font-weight:600;padding:0 18px;border-radius:22px;white-space:nowrap}
+#pill{position:fixed;z-index:4;left:50%;transform:translateX(-50%);bottom:calc(var(--sb) + 122px);background:var(--lamp);color:var(--bar);font-weight:600;padding:0 18px;border-radius:22px;white-space:nowrap}
 #msg{position:fixed;z-index:8;left:16px;right:16px;top:calc(var(--st) + 60px);margin:auto;max-width:420px;background:#f3f6f5;color:#10181a;padding:12px 16px;border-radius:12px;font-weight:600;text-align:center}
 </style>
 <main id="read" tabindex="0" aria-label="Book pages"><article id="flow" lang="en"></article></main>
+<canvas id="curl" hidden aria-hidden="true"></canvas><div id="folio" aria-hidden="true"></div>
 <header id="hd"><button id="bHome" aria-label="Back to your stories"><svg class="i" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button id="bToc" aria-label="Chapters"><svg class="i" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button><div id="where"></div><button id="bMark" aria-label="Bookmark this page" aria-pressed="false"><svg class="i" viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></svg></button><button id="bLook" aria-label="Text size, colours and voice" style="font:600 20px Literata,serif">Aa</button></header>
 <button id="pill" hidden>Back to the narrator</button>
 <div id="msg" role="status" hidden></div>
-<footer><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Position in chapter"><button id="now"></button>
+<footer><div class="trk"><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Page in this chapter"><i id="nv" hidden></i></div><div class="pos"><span id="pgA"></span><span id="pgB"></span></div><button id="now"></button>
 <div class="row"><button id="bSleep" aria-label="Sleep timer"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></button><button id="bBack" aria-label="Back"><svg class="i" viewBox="0 0 24 24"><path d="M4 4v6h6M4.5 10a8.5 8.5 0 1 1-1 5"/></svg></button><button id="play" aria-label="Play"><svg viewBox="0 0 24 24"><path id="pi" d="M7 4l14 8-14 8z"/></svg></button><button id="bFwd" aria-label="Forward"><svg class="i" viewBox="0 0 24 24"><path d="M20 4v6h-6M19.5 10a8.5 8.5 0 1 0 1 5"/></svg></button><button id="bDark" aria-label="Dark mode: turn the screen black"><svg class="i" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.500 10.5z"/></svg></button></div></footer>
 
 <style>
@@ -138,8 +144,9 @@ dialog>div{padding:18px 18px calc(var(--sb) + 22px)}
 dialog h2{font:600 24px/1.2 Saira,sans-serif;margin-bottom:12px}
 .list button{display:grid;grid-template-columns:auto 1fr auto;gap:12px;width:100%;text-align:left;align-items:center;min-height:52px;font-size:17px;padding:0 8px}
 .list b{font-weight:600;color:var(--mark);min-width:2.2em}.list i{font-style:normal;color:var(--dim);font-size:14px}.list .on{background:var(--hi)}
-body.lib .list b{color:var(--lamp)}
+body.lib .list b{color:var(--lamp)}.list h3{font:600 18px/1.3 Saira,sans-serif;margin:18px 8px 6px;color:var(--lamp)}.list h3:first-child{margin-top:2px}
 .set{display:flex;gap:8px;margin:6px 0 18px;flex-wrap:wrap}.set button{flex:1 0 auto;background:var(--bg);height:48px;font-weight:600}.set button.on{background:var(--lamp);color:var(--bar)}
+#sNow{flex:0 0 56px;display:grid;place-items:center;font-size:19px;font-weight:600}.set button:disabled{opacity:.35}
 .wide{width:100%;height:54px;background:var(--lamp);color:var(--bar);font-weight:600;font-size:17px;margin-top:4px}
 dialog p,label{display:block;margin:0 0 6px;color:var(--dim)}
 input.t,textarea{width:100%;font:16px/1.5 Saira,sans-serif;color:var(--ink);background:var(--bg);border:0;border-radius:10px;padding:12px;margin-bottom:16px}
@@ -156,9 +163,8 @@ body.drop::after{content:"Drop your story here";position:fixed;inset:12px;z-inde
 #black{position:fixed;inset:0;background:#000;color:#4a4a4a;z-index:20;display:grid;place-items:center;text-align:center;font-size:16px;cursor:none}
 #black span{transition:opacity 2s 2.5s}#black.fade span{opacity:0}
 </style>
-<dialog id="dToc" aria-label="Chapters"><div><h2>Chapters</h2><div class="list" id="toc"></div><div class="list" id="marks"></div></div></dialog>
-<dialog id="dEps" aria-label="Episodes"><div><h2 id="epTitle"></h2><div class="list" id="eps"></div></div></dialog>
-<dialog id="dLook" aria-label="Reading settings"><div><h2>Reading and voice</h2><p>Text size</p><div class="set"><button id="sMinus" style="font-size:15px">A</button><button id="sPlus" style="font-size:24px">A</button></div><p>Colours</p><div class="set" id="looks"><button data-l="deep">Story</button><button data-l="ember">Ember</button><button data-l="paper">Paper</button></div><p>Speed</p><div class="set" id="speeds"><button data-v="0.85">0.85×</button><button data-v="1">1×</button><button data-v="1.15">1.15×</button><button data-v="1.3">1.3×</button></div><p>Voice for this story. Tap one to hear it</p><div class="set" id="voices"></div><div id="fullBox"><p>Give long lines to the characters</p><div class="set" id="fullSet"><button data-f="">Off, one voice</button><button data-f="1">On</button></div></div><p>Background sound</p><div class="set" id="seaSet"><button data-s="">Off</button><button data-s="1">On</button></div></div></dialog>
+<dialog id="dToc" aria-label="Chapters"><div><h2 id="tocT">Chapters</h2><div class="list" id="toc"></div><div class="list" id="marks"></div></div></dialog>
+<dialog id="dLook" aria-label="Reading settings"><div><h2>Reading and voice</h2><p>Text size</p><div class="set"><button id="sMinus" style="font-size:15px" aria-label="Smaller text">A</button><output id="sNow" aria-live="polite"></output><button id="sPlus" style="font-size:24px" aria-label="Bigger text">A</button></div><p>Colours</p><div class="set" id="looks"><button data-l="deep">Story</button><button data-l="ember">Ember</button><button data-l="paper">Paper</button></div><p>Speed</p><div class="set" id="speeds"><button data-v="0.85">0.85×</button><button data-v="1">1×</button><button data-v="1.15">1.15×</button><button data-v="1.3">1.3×</button></div><p>Voice for this story. Tap one to hear it</p><div class="set" id="voices"></div><div id="fullBox"><p>Give long lines to the characters</p><div class="set" id="fullSet"><button data-f="">Off, one voice</button><button data-f="1">On</button></div></div><p>Background sound</p><div class="set" id="seaSet"><button data-s="">Off</button><button data-s="1">On</button></div></div></dialog>
 <dialog id="dVoice" aria-label="Set up the built-in voice"><div><h2>Set up the built-in voice</h2><p style="font-size:16px;margin-bottom:14px">This voice reads on your device, so it can read any story you add. It’s a one-time 84 MB download, so Wi-Fi is best. It’s already on its way.</p><div class="load"><i id="vBar"></i></div><button class="wide" id="vGo">Play when it’s ready</button><button class="wide plain" id="vRec" hidden>Play the recording instead</button></div></dialog>
 <dialog id="dHold" aria-label="This sentence"><div><p id="hText" style="font:400 17px/1.5 Literata,serif;color:var(--ink);margin-bottom:14px"></p><button class="wide" id="hPlay">Play from here</button><button class="wide plain" id="hMark">Bookmark it</button><button class="wide plain" id="hCopy">Copy</button></div></dialog>
 <dialog id="dMore" aria-label="More"><div><h2>Your reading</h2><div id="mStats"></div><div id="mOff"><h2>Save for offline</h2><p>Saved recordings play with no signal.</p><div class="list" id="offList"></div></div><div id="mFiles"><h2>Backup</h2><p>One file with your own stories, places and bookmarks. Use it to move to another phone or computer.</p><div class="set"><button id="mBack">Save a backup</button><label class="btn">Restore one<input type="file" id="mRest" accept=".json,application/json"></label></div><h2>Record a story in the best voice</h2><p>If this is your site: upload the story file to its stories folder on GitHub. It gets recorded by itself and shows up here for everyone. A one hour story takes about 15 minutes.</p><div class="set"><a class="btn" href="https://github.com/ghostlygamer8856-glitch/nightstand/upload/main/stories" target="_blank" rel="noopener">Open the stories folder</a></div><h2>Put it on your home screen</h2><p>iPhone: Share, then Add to Home Screen. Android: the ⋮ menu, then Install. It opens full screen, like an app.</p></div></div></dialog>
@@ -175,9 +181,10 @@ body.drop::after{content:"Drop your story here";position:fixed;inset:12px;z-inde
 <div id="black" hidden><span>Tap anywhere to turn the screen back on</span></div>
 <audio id="au" preload="auto"></audio><audio id="sea" loop preload="none"></audio>
 
-<script src="scenes.js?v=14bc2576"></script>
+<script src="scenes.js?v=46cd2d9f"></script>
 <script src="library.js"></script>
-<script src="story.js?v=14bc2576"></script>
-<script src="narrator.js?v=14bc2576"></script>
-<script src="app.js?v=14bc2576"></script>
+<script src="story.js?v=46cd2d9f"></script>
+<script src="narrator.js?v=46cd2d9f"></script>
+<script src="curl.js?v=46cd2d9f"></script>
+<script src="app.js?v=46cd2d9f"></script>
 </body></html>

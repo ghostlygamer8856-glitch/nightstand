@@ -32,7 +32,7 @@ def parse(text):
                 k, v = line.split(':', 1)
                 head[k.strip().lower()] = v.strip()
         body = (body + '\n')[m.end():]
-    chapters, para = [], []
+    chapters, para, part = [], [], ''
 
     def flush():
         if para:
@@ -55,10 +55,15 @@ def parse(text):
             para.clear()
     for line in body.split('\n'):
         s = line.strip()
-        if re.match(r'#{1,3}\s+\S', s):
+        e = re.fullmatch(r'={3,}\s*(\S.*?)\s*=*', s)
+        if e:                                                   # === Episode 2: Name
+            flush()
+            part = e[1]
+        elif re.match(r'#{1,3}\s+\S', s):
             flush()
             t, _, mark = re.sub(r'^#+\s*', '', s).partition('|')
-            chapters.append(dict(t=t.strip(), m=mark.strip(), b=[]))
+            chapters.append(dict(t=t.strip(), m=mark.strip(), b=[], **({'g': part} if part else {})))
+            part = ''
         elif re.fullmatch(r'([*~_\-]\s*){3,}', s):
             flush()
             if chapters:
@@ -139,7 +144,7 @@ def text_only(s):
     out = []
     for c in s['ch']:
         m, _, u = c['m'].partition(' ')
-        out.append({'t': c['t'], 'm': m, **({'u': u} if u else {}), **({'v': c['v']} if c.get('v') else {}), 'b': [[b[0], q, x] for q, b in enumerate(c['b']) for x in (split(b[2]) or [''])]})
+        out.append({'t': c['t'], 'm': m, **({'u': u} if u else {}), **({'v': c['v']} if c.get('v') else {}), **({'g': c['g']} if c.get('g') else {}), 'b': [[b[0], q, x] for q, b in enumerate(c['b']) for x in (split(b[2]) or [''])]})
     save(s, out)
 
 
@@ -162,10 +167,10 @@ def record(s, workers):
     for n, c in enumerate(s['ch']):
         me = c['me'] = VOICES.get(c.get('v', '').lower(), voice)
         of = c['of'] = lambda b, me=me: (me, pace) if b[0] == 'p' else (radio.get(b[1].lower(), 'bm_george'), .95)
-        plain = not re.match('(chapter|epilogue|prologue)', c['t'], re.I)
-        count += not re.match('(epilogue|prologue)', c['t'], re.I)
+        plain = not re.match('(chapter|epilogue|prologue|interlude)', c['t'], re.I)
+        count += not re.match('(epilogue|prologue|interlude)', c['t'], re.I)
         number = NUM[count - 1] if 0 < count <= 20 else count
-        c['say'] = ([f'{h["series"]}.'] if n == 0 and h.get('series') else []) + ([f'{h.get("title", id)}.'] if n == 0 else []) + ([f'Chapter {number}.'] if len(s['ch']) > 1 and plain else []) + ([c['t'] + '.'] if c['t'] else [])
+        c['say'] = ([f'{h.get("title", id)}.'] if n == 0 else []) + ([f'Chapter {number}.'] if len(s['ch']) > 1 and plain else []) + ([c['t'] + '.'] if c['t'] else [])
         lines += [(me, pace, x) for x in c['say']]
         for b in c['b']:
             if b[0] in 'pr':
@@ -263,7 +268,7 @@ def shelf():
             continue
         b = json.load(open(book_file(s['id']), encoding='utf-8'))
         row = dict(id=s['id'], title=h.get('title', s['id'].replace('-', ' ').title()), hook=h.get('hook', ''), blurb=h.get('blurb', ''), scene=h.get('cover', 'forest').lower() if h.get('cover', '').lower() in SCENES else 'forest',
-                   voice=h.get('voice', 'Heart'), **({'series': h['series'], 'season': int(h.get('season', 1)), 'episode': int(h.get('episode', 1))} if h.get('series') else {}), people=h.get('people', ''), file=f'books/{s["id"]}.json?v={b["hash"][:6]}', count=len(b['ch']), mins=round(sum(c.get('len', 300) for c in b['ch']) / 60), added=b['added'])
+                   voice=h.get('voice', 'Heart'), **({'season': int(h.get('season', 1)), 'parts': [[n, c['g']] for n, c in enumerate(b['ch']) if c.get('g')]} if any(c.get('g') for c in b['ch']) else {}), people=h.get('people', ''), file=f'books/{s["id"]}.json?v={b["hash"][:6]}', count=len(b['ch']), mins=round(sum(c.get('len') or sum(len(x[2].split()) for x in c['b']) / 155 * 60 for c in b['ch']) / 60), added=b['added'])
         rows.append((float(h.get('order', 0)), -b['added'], row))
     rows.sort(key=lambda r: r[:2])
     with open(os.path.join(DOCS, 'library.js'), 'w', encoding='utf-8') as f:

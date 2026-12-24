@@ -3,7 +3,7 @@ Run it before every push that changes the app."""
 import hashlib, os, re
 D = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'docs')
 h = hashlib.sha256()
-for n in ('app.js', 'narrator.js', 'story.js', 'scenes.js', 'voice/worker.js'):
+for n in ('app.js', 'narrator.js', 'story.js', 'scenes.js', 'curl.js', 'voice/worker.js'):
     if os.path.exists(os.path.join(D, n)):
         h.update(open(os.path.join(D, n), 'rb').read())
 i = open(os.path.join(D, 'index.html'), encoding='utf-8').read()
